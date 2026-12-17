@@ -239,7 +239,7 @@ nav .nav-cta[aria-current] {background:var(--green)}
 .loan .game-link {display:flex;width:fit-content;margin:1.55rem auto 0;padding:.8rem 1.3rem}
 .loan .game-link span {font-size:1.3rem;line-height:1}
 
-/* Vijf vaste bestemmingen, ook op kleine schermen. */
+/* Zes vaste bestemmingen, ook op kleine schermen. */
 .mast nav {flex-wrap:wrap}
 .mast nav a {white-space:nowrap}
 @media (max-width:700px) {
@@ -249,7 +249,9 @@ nav .nav-cta[aria-current] {background:var(--green)}
   .mast nav a {min-height:44px;display:flex;align-items:center}
   .mast .nav-cta {padding:.6rem .72rem}
 }
-@media (max-width:380px) {
+@media (max-width:475px) {
+  .mast nav {display:grid;grid-template-columns:repeat(3,1fr);font-size:.94rem}
+  .mast nav a {justify-content:center}
   .mast nav .nav-cta,.mast nav .nav-cta[aria-current] {background:none;color:var(--ink);padding:.8rem 0}
   .mast .nav-cta[aria-current] {text-decoration:underline .18em var(--gold);text-underline-offset:.35em}
 }
@@ -259,7 +261,7 @@ nav .nav-cta[aria-current] {background:var(--green)}
 }
 
 /* Samen */
-.friends:has(+.together) {margin-bottom:1.5rem}
+.friends:has(+.friends) {margin-bottom:1.5rem}
 .together {background:var(--peach)}
 .together img {border-radius:1rem;object-fit:cover}
 .samen .intro .more {margin:1rem auto 0}
@@ -308,4 +310,18 @@ nav .nav-cta[aria-current] {background:var(--green)}
   .moments li {grid-template-columns:1fr}
   .paper table {overflow-wrap:anywhere}
   .paper :is(th,td):nth-child(2) {white-space:nowrap;hyphens:none}
+}
+
+/* Geld */
+.money-link,.money-note {background:#e2f1f8}
+.money .paper {margin-top:0}
+.money .money-note {padding:1.15rem 1.45rem;border-radius:1.25rem}
+.money h3 {font-size:1.6rem}
+.payment-example {background:white;border-radius:1.35rem;margin-top:1.5rem;padding:1rem 1.5rem;box-shadow:0 6px 0 #f1e4ce}
+.payment-example div {display:flex;justify-content:space-between;gap:.3rem 1rem;padding:.65rem 0;flex-wrap:wrap}
+.payment-example div+div {border-top:1px dashed var(--rule)}
+.payment-example dd {font-weight:900;color:var(--green);overflow-wrap:anywhere}
+@media(min-width:701px) and (max-width:780px) {
+  .mast nav {gap:.68rem;font-size:.88rem}
+  .mast .nav-cta {padding:.72rem .8rem}
 }

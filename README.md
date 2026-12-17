@@ -2,7 +2,7 @@
 
 **Je begint met niets. Behalve het vertrouwen van een ander.**
 
-[Home](index.html) · [Lenen](lenen.html) · [Het leenspel](leenspel.html) · [Samen](samen.html) · [Protocol](protocol.html) · [PAACT 1.0 (pdf)](docs/PAACT-NL-1.0.pdf)
+[Home](index.html) · [Lenen](lenen.html) · [Het leenspel](leenspel.html) · [Samen](samen.html) · [Geld](geld.html) · [Protocol](protocol.html) · [PAACT 1.0 (pdf)](docs/PAACT-NL-1.0.pdf)
 
 Dit is de broncode van de Nederlandstalige, statische website [paacty.com](https://paacty.com). De site laat zien wat Paacty is en wat het protocol PAACT doet, aan de hand van fictieve voorbeelden. De site verwerkt geen betalingen. De demonstraties vragen geen persoonsgegevens en gebruiken geen trackers of cookies. De webhost ontvangt bij een bezoek wel de gebruikelijke verzoeken voor webbestanden.
 
@@ -159,6 +159,7 @@ Dubbelklik op [index.html](index.html). Alle pagina's, afbeeldingen, scripts en 
 - Open [Test de bonnen](index.html#bonnen). Wissel tussen A en B met een klik, een tik, of met Tab en de pijltjestoetsen. Bon A toont 'Op tijd!' en bon B 'We weten het niet zeker'. Beide gaan over dezelfde betaling. Op 17 december is 10:59:58 in Amsterdam gelijk aan 09:59:58 UTC.
 - Vergroot de illustratie met het pictogram rechtsonder en sluit met Escape. De volledige PNG wordt pas op verzoek geladen. De kleine WebP is voor schermen tot en met 700 CSS-pixels.
 - Open [Samen](samen.html) en volg de link naar de proef. Controleer of de download vier bladen met versie 01.2 bevat. Controleer op blad 1 de kolommen Wederdienst en Druk.
+- Open [Geld](geld.html). Deze uitleg bevat alleen fictieve voorbeelden. De lokale proefapp en de bestandslezer blijven buiten de webmap.
 - Open [Protocol](protocol.html) en controleer de negen begrippen, drie soorten tijd en de vijf uitkomsten. De webeditie bevat de proefbestanden van versie 1.0, zoals beschreven in het werkdocument. Bij openen als lokaal bestand kan een browser de pdf direct tonen.
 - In het netwerkpaneel van Chrome horen bij de eerste weergave uitsluitend bestanden uit deze map te staan. Test ook op 375 pixels breed en met minder beweging ingeschakeld. De bonnen op de homepage werken zonder JavaScript. Voor confetti en de vergrote illustratie in een dialoog is JavaScript nodig.
 
