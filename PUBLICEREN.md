@@ -21,14 +21,14 @@ git diff --stat origin/main..main
 git push origin main
 ```
 
-Controleer de uitkomst bij [Actions](https://github.com/wiard/paacty.com/actions). Test daarna de [homepage](https://paacty.com/), het [leenspel](https://paacty.com/leenspel.html) en de [pdf-download](https://paacty.com/docs/PAACT-NL-1.0.pdf).
+Controleer de uitkomst bij [Actions](https://github.com/wiard/paacty.com/actions). Test daarna de [homepage](https://paacty.com/), het [leenspel](https://paacty.com/leenspel.html), [Samen](https://paacty.com/samen.html) en beide downloads voor [Samen 01.2](https://paacty.com/docs/Paacty-Samen-01.2.pdf) en [PAACT 1.0](https://paacty.com/docs/PAACT-NL-1.0.pdf).
 
 ## 1. GitHub voorbereiden
 
 De site is al ingericht. Gebruik deze stappen bij controle of herstel.
 
 1. Controleer of `paacty.com` bij de [Pages-instellingen van het GitHub-account](https://github.com/settings/pages) is geverifieerd. Volg zo nodig de [handleiding voor domeinverificatie](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages). Bewaar in Hostnet het TXT-record voor `_github-pages-challenge-wiard.paacty.com` met de door GitHub getoonde code.
-2. Alle bestanden van een openbare repository zijn zichtbaar. Controleer vóór publicatie ook de [downloadbare pdf](docs/PAACT-NL-1.0.pdf) en de ingesloten bijlagen. Houd privésleutels, databases en echte spelgeschiedenissen buiten de repository.
+2. Alle bestanden van een openbare repository zijn zichtbaar. Controleer vóór publicatie ook de [downloadbare pdf](docs/PAACT-NL-1.0.pdf) en de ingesloten bijlagen. Controleer ook de [vier lege proefbladen](docs/Paacty-Samen-01.2.pdf). Houd ingevulde bladen, het checkpointpakket, privésleutels, databases en echte spelgeschiedenissen buiten de repository.
 3. Kies bij [Settings → Pages](https://github.com/wiard/paacty.com/settings/pages) onder **Build and deployment** voor **Deploy from a branch**, vervolgens `main` en `/ (root)`. Sla eventuele wijzigingen op. Zie [GitHub over de publicatiebron](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 4. Controleer vóór een DNS-wijziging of **Custom domain** op `paacty.com` staat. Het bestand [`CNAME`](CNAME) bevat alleen die domeinnaam. [`.nojekyll`](.nojekyll) zorgt dat GitHub de statische bestanden rechtstreeks publiceert.
 

@@ -2,7 +2,7 @@
 
 **Je begint met niets. Behalve het vertrouwen van een ander.**
 
-[Home](index.html) · [Lenen](lenen.html) · [Het leenspel](leenspel.html) · [Protocol](protocol.html) · [PAACT 1.0 (pdf)](docs/PAACT-NL-1.0.pdf)
+[Home](index.html) · [Lenen](lenen.html) · [Het leenspel](leenspel.html) · [Samen](samen.html) · [Protocol](protocol.html) · [PAACT 1.0 (pdf)](docs/PAACT-NL-1.0.pdf)
 
 Dit is de broncode van de Nederlandstalige, statische website [paacty.com](https://paacty.com). De site laat zien wat Paacty is en wat het protocol PAACT doet, aan de hand van fictieve voorbeelden. De site verwerkt geen betalingen. De demonstraties vragen geen persoonsgegevens en gebruiken geen trackers of cookies. De webhost ontvangt bij een bezoek wel de gebruikelijke verzoeken voor webbestanden.
 
@@ -16,10 +16,16 @@ Dit is de broncode van de Nederlandstalige, statische website [paacty.com](https
 
 | | Wat het is |
 |---|---|
-| **PAACT** | *Protocol for Actors, Agreements, Context and Time*. Een voorstel voor een open protocol voor afspraken en vertrouwen. Het legt vast wie wat heeft afgesproken, wie mag verklaren dat de afspraak is nagekomen, en welke informatie een beslissing onderbouwde. |
-| **Paacty** | De website waarop je PAACT uitprobeert. Het plan is een speleconomie waarin mensen onder een pseudoniem afspraken maken en vertrouwen opbouwen. |
+| **PAACT** | *Protocol for Actors, Agreements, Context and Time*. Een voorstel voor een open protocol voor afspraken, bewijs en tijd. Het legt vast wie wat heeft afgesproken, wie mag verklaren dat de afspraak is nagekomen, en welke informatie een beslissing onderbouwde. |
+| **Paacty** | De website waarop je PAACT uitprobeert. Je kunt alleen spelen of met zes deelnemers en een spelleider een papieren proef doen. |
 
 PAACT verplaatst zelf geen geld en geen goederen. Met de regels, de relevante geschiedenis en het bijbehorende bewijs kan een controleur een eerder oordeel narekenen.
+
+## Samen 01.2
+
+[Je hebt meer te geven dan geld.](samen.html) In de [proef van vier bladen](docs/Paacty-Samen-01.2.pdf) maken twee teams één speelkaart. Bij Trust krijgt de proeflezer één persoonlijke test tegoed na een bevestigde tip. Bij Gift kiest de schrijver zelf of die iets terugdoet. Dit is een afzonderlijke proef met spelafspraken. De technische Trust-proeven verderop gebruiken fictieve punten.
+
+Het doel is uitzoeken of beide makers de afspraak begrijpen. Eén paar per regel is te weinig om de spelregels onderling te beoordelen. De spelleider houdt de scores privé. Na de proef blijft alleen de gezamenlijk gekozen tekst over. De bibliotheek, maaltijd en tuin zijn ideeën voor later.
 
 ## De vraag waar het mee begon
 
@@ -152,7 +158,8 @@ Dubbelklik op [index.html](index.html). Alle pagina's, afbeeldingen, scripts en 
 - Open [Lenen](lenen.html). Kies 23:59 en 00:01. De uitkomst wisselt tussen op tijd en te laat. De twee proeven in de pdf toetsen de grens op de seconde.
 - Open [Test de bonnen](index.html#bonnen). Wissel tussen A en B met een klik, een tik, of met Tab en de pijltjestoetsen. Bon A toont 'Op tijd!' en bon B 'We weten het niet zeker'. Beide gaan over dezelfde betaling. Op 17 december is 10:59:58 in Amsterdam gelijk aan 09:59:58 UTC.
 - Vergroot de illustratie met het pictogram rechtsonder en sluit met Escape. De volledige PNG wordt pas op verzoek geladen. De kleine WebP is voor schermen tot en met 700 CSS-pixels.
-- Open [Protocol](protocol.html) en controleer de vijf uitkomsten. De webeditie bevat de proefbestanden van versie 1.0, zoals beschreven in het werkdocument. Bij openen als lokaal bestand kan een browser de pdf direct tonen.
+- Open [Samen](samen.html) en volg de link naar de proef. Controleer of de download vier bladen met versie 01.2 bevat. Controleer op blad 1 de kolommen Wederdienst en Druk.
+- Open [Protocol](protocol.html) en controleer de negen begrippen, drie soorten tijd en de vijf uitkomsten. De webeditie bevat de proefbestanden van versie 1.0, zoals beschreven in het werkdocument. Bij openen als lokaal bestand kan een browser de pdf direct tonen.
 - In het netwerkpaneel van Chrome horen bij de eerste weergave uitsluitend bestanden uit deze map te staan. Test ook op 375 pixels breed en met minder beweging ingeschakeld. De bonnen op de homepage werken zonder JavaScript. Voor confetti en de vergrote illustratie in een dialoog is JavaScript nodig.
 
 ### Het leenspel testen
@@ -166,7 +173,7 @@ Open [Het leenspel](leenspel.html) direct, of via Home of Lenen. Het spel werkt 
 | € 20 | Speelbank | Omfietsen | Op tijd | € 5 | 3 |
 | € 20 | Speelbank | Pontje | Op tijd | € 0 | 2 |
 
-Controleer ook dat je bij de papieren afspraak geen kaartje voor het pontje kunt kopen. Vraag na het oordeel om de exacte tijd. De aanvullende verklaring maakt de terugbetaling aantoonbaar op tijd. Bij de speelbank ligt 16.35 precies op de grens, en het bericht komt pas om 17.20 binnen. Met Opnieuw ga je terug naar het standaardplafond van € 15.
+Controleer ook dat je bij de papieren afspraak geen kaartje voor het pontje kunt kopen. Vraag na het oordeel om de exacte tijd. Bij Fiets om bevestigt de vriend 16:35, dus 25 minuten vóór 17:00. Bij de speelbank ligt 16:35 precies op de grens. Beide berichten komen om 17:20 binnen. Met Opnieuw ga je terug naar het standaardplafond van € 15.
 
 ## Nog in te vullen
 
@@ -179,6 +186,7 @@ De stappen voor GitHub Pages, de DNS bij Hostnet, HTTPS en de doorverwijzing van
 
 ## Materiaal en licenties
 
+- De [buurttuin](assets/img/buurttuin.webp) is een met ImageGen gemaakte illustratie voor Samen, met de winkelscène als stijlvoorbeeld.
 - De winkelscène komt uit figuur 1 van het werkdocument. De PNG en beide WebP-bestanden zijn afgeleid van de ingesloten afbeelding van 1536 × 1024 pixels. De site gebruikt uitsneden van dezelfde afbeelding. De deelafbeelding is de volledige PNG.
 - Het woordmerk en de tekst gebruiken lokaal opgeslagen [Fredoka](assets/fonts/fredoka-OFL.txt) en [Nunito](assets/fonts/nunito-OFL.txt), onder de SIL Open Font License.
 - © Wiard Vasen voor PAACT en Paacty. Een licentie voor de code en het werkdocument volgt nog.
