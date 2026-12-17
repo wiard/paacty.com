@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://paacty.com/paact.html">
+  <title>Sluit een paact · Paacty-demo</title>
+  <meta name="description" content="Probeer met Noor en Daan hoe je samen een paact sluit. Vier stappen met fictieve keuzes, zonder opslag.">
+  <meta name="theme-color" content="#fff9ee">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/paact.css">
+  <script defer src="assets/js/confetti.js"></script>
+  <script defer src="assets/js/paact.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="Paacty">
+  <meta property="og:url" content="https://paacty.com/paact.html">
+  <meta property="og:title" content="Sluit een paact · Paacty-demo">
+  <meta property="og:description" content="Probeer met Noor en Daan hoe je samen een paact sluit. Vier stappen met fictieve keuzes, zonder opslag.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Sluit een paact · Paacty-demo">
+  <meta name="twitter:description" content="Probeer met Noor en Daan hoe je samen een paact sluit. Vier stappen met fictieve keuzes, zonder opslag.">
+</head>
+<body>
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+  <header class="mast wrap">
+    <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+    <a class="phase" href="#status">In ontwikkeling</a>
+    <nav aria-label="Hoofdnavigatie">
+      <a href="index.html">Home</a>
+      <a href="lenen.html">Lenen</a>
+      <a href="leenspel.html">Het leenspel</a>
+      <a href="samen.html">Samen</a>
+      <a href="geld.html">Geld</a>
+      <a class="nav-cta" href="protocol.html">Protocol</a>
+    </nav>
+  </header>
+  <main id="inhoud" class="wrap paact-page">
+    <h1>Sluit een paact <span>· Demo</span></h1>
+    <div id="paact-example" class="paact">
+      <section>
+        <h2>1 · Met wie?</h2>
+        <p>Je kunt iets afspreken met een persoon, een groep of een initiatief zoals de buurttuin. Noor kiest <strong>een persoon, Daan</strong>.</p>
+        <p>Je nodigt iemand uit met een link of QR-code. Paacty vraagt niet om je contacten.</p>
+        <p class="paact-note">Paacty is in ontwikkeling. Dit is een voorbeeld. Er wordt niets opgeslagen of verstuurd.</p>
+      </section>
+      <section>
+        <h2>2 · Wat spreken we af?</h2>
+        <p>Je kunt hulp of tijd aanbieden, iets lenen, iets geven of afspraken maken over geld. <strong>Noor schiet Daan € 40 voor.</strong></p>
+        <p class="paact-note">Paacty is in ontwikkeling. Dit is een voorbeeld. Er wordt niets opgeslagen of verstuurd.</p>
+      </section>
+      <section>
+        <h2>3 · Hoe?</h2>
+        <p>Bij <strong>Trust</strong> staat er iets tegenover. De ontvanger van de wederdienst kan die kwijtschelden. Bij <strong>Gift</strong> hoef je niets terug te doen en ontstaat er geen schuld.</p>
+        <p>Noor en Daan kiezen Trust. Een deadline is optioneel. Hier betaalt Daan vóór 1 februari terug, dus 31 januari om 23:59 is op tijd.</p>
+        <p>Jijzelf, de ander of de bank kan de ontvangst bevestigen. In dit voorbeeld bevestigt Noor. Bekijk ook de demo <a href="bank.html">Koppel je bank</a>.</p>
+        <p>Spelafspraak, geen juridische verplichting.</p>
+        <p class="paact-note">Paacty is in ontwikkeling. Dit is een voorbeeld. Er wordt niets opgeslagen of verstuurd.</p>
+      </section>
+      <section>
+        <h2>4 · Samen tekenen</h2>
+        <p>Speel beide rollen. Vink beide vakjes aan om de uitkomst te zien.</p>
+        <div class="paact-sign">
+          <input type="checkbox" id="noor" autocomplete="off"><label for="noor">Noor zegt ja</label>
+          <input type="checkbox" id="daan" autocomplete="off"><label for="daan">Daan zegt ja</label>
+          <div class="paact-result" role="status">
+            <h3>Paact gesloten! 🎉</h3>
+            <p>Noor schiet € 40 voor. Daan betaalt vóór 1 februari terug. Noor bevestigt de ontvangst.</p>
+            <strong>Op tijd terugbetaald?</strong>
+            <p>31 januari, 23:59 · Net op tijd!<br>1 februari, 00:01 · Eén minuutje te laat</p>
+            <a href="lenen.html#proberen">Probeer het bij Lenen →</a>
+          </div>
+        </div>
+        <p class="paact-note">Paacty is in ontwikkeling. Dit is een voorbeeld. Er wordt niets opgeslagen of verstuurd.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p class="notice" id="status"><span aria-hidden="true"></span>In Paacty maak je spelafspraken. We willen elkaar hiermee geen juridische verplichtingen opleggen.</p>
+      <div class="foot">
+        <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+        <a href="lenen.html">Lenen</a>
+        <a href="samen.html">Samen</a>
+        <a href="geld.html">Geld</a>
+        <a href="protocol.html">Het protocol</a>
+        <a href="docs/PAACT-NL-1.0.pdf" download>Werkdocument 1.0 (pdf)</a>
+        <!-- CONTACT_EMAIL: vervang de volgende span door een mailto-link zodra het adres bekend is. -->
+        <span class="contact">Contact · e-mailadres volgt</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

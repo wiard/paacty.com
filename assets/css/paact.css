@@ -1,0 +1,67 @@
+.paact-page {max-width:38rem;padding:1.75rem 0 4rem}
+.paact-page h1 {font-size:clamp(2rem,6vw,3rem);text-align:center;margin-bottom:1.5rem}
+.paact-page h1 span,.paact a {color:var(--green)}
+dialog.paact {
+  color:var(--ink);width:min(36rem,94vw);max-height:92dvh;border-radius:1.6rem;
+  background:white;box-shadow:0 12px 60px #101c3540;overscroll-behavior:contain;
+}
+.paact section {padding:clamp(1rem,4vw,2rem);background:white;line-height:1.42}
+.paact-page section {border-radius:1.6rem;box-shadow:0 8px 26px #90532912;margin-bottom:1.2rem}
+.paact h2 {font-size:clamp(1.7rem,5vw,2.2rem);margin-bottom:1rem}
+.paact h2:focus {outline:none}
+.paact p {margin-block:.85rem}
+.paact .paact-note {color:#505e66;font-size:.88rem;margin:1.2rem 0 0;padding-top:.85rem;border-top:1px dashed var(--rule)}
+.paact-top,.paact-controls {display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.paact-top {font-weight:900;color:var(--green);margin-top:-.6rem}
+.paact progress {display:block;width:100%;height:.38rem;margin:.5rem 0 1.25rem;accent-color:var(--green);border:0;background:#e6f4e3;border-radius:1rem;overflow:hidden}
+.paact progress::-webkit-progress-bar {background:#e6f4e3}
+.paact progress::-webkit-progress-value {background:var(--green)}
+.paact button,.paact-top a {
+  display:inline-flex;position:static;width:auto;height:auto;min-height:44px;
+  border:0;box-shadow:none;background:none;border-radius:2rem;color:var(--ink);
+  font:900 1rem/1.2 Nunito,sans-serif;align-items:center;justify-content:center;padding:.5rem;
+}
+.paact button:hover:enabled,.paact-top a:hover {color:var(--green);background:#eff9ec}
+.paact button:disabled {opacity:.48;cursor:default}
+.paact-controls {margin-top:1.2rem}
+.paact-controls button:last-child {color:white;background:var(--green);padding:.8rem 1.25rem}
+.paact-controls button:last-child:hover {background:var(--ink);color:white}
+.paact fieldset {margin:.8rem 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.paact .paact-partner {grid-template-columns:1fr}
+.paact .paact-witness {grid-template-columns:repeat(3,minmax(0,1fr))}
+.paact legend {font-weight:900;padding:0 0 .45rem}
+.paact fieldset label,.paact-sign label {
+  display:flex;flex-direction:column;justify-content:center;align-items:start;
+  text-align:left;padding:.8rem 1rem;gap:.18rem;border:2px solid #e0dfd6;border-radius:1rem;
+  background:#fffdf6;font-size:1.05rem;overflow-wrap:anywhere;line-height:1.24;
+}
+.paact fieldset label:hover,.paact-sign label:hover {border-color:var(--green)}
+.paact fieldset label small {font-size:.92rem;font-weight:650}
+.paact fieldset label strong {width:100%}
+.paact fieldset input:checked+label,.paact-sign input:checked+label {
+  background:#edfae6;color:#124935;border-color:#228445;
+}
+.paact fieldset input:checked+label strong::after {content:"✓";float:right;color:#006454;font-weight:1000}
+.paact input:focus-visible+label {outline:3px solid #1971bc;outline-offset:1px}
+.paact input[type="checkbox"] {accent-color:var(--green);width:1.25rem;height:1.25rem;cursor:pointer;margin:0;flex:none}
+.paact-deadline {display:flex;align-items:center;gap:.6rem;min-height:44px}
+.paact-sign {display:grid;grid-template-columns:auto 1fr;align-items:center;row-gap:.55rem}
+.paact-sign input {grid-column:1;position:relative;left:1rem;z-index:1}
+.paact-sign label {grid-column:1/-1;padding-left:3rem;font-weight:900}
+.paact-sign input:first-child,.paact-sign input:first-child+label {grid-row:1}
+.paact-sign input:nth-of-type(2),.paact-sign input:nth-of-type(2)+label {grid-row:2}
+.paact-sign input:not(:checked)~.paact-result {display:none}
+.paact-result {position:relative;grid-column:1/-1;text-align:center;padding:1.2rem .5rem;background:var(--cream);border-radius:1rem}
+.paact-result h3 {color:var(--green);font-size:1.75rem}
+.paact-result p {margin:.55rem 0}
+.paact-result a {font-weight:900}
+@media (max-width:520px) {
+  .paact fieldset label {padding:.7rem;font-size:1rem}
+  .paact .paact-note {margin-top:.8rem;padding-top:.65rem}
+  .paact .paact-controls {margin-top:.75rem}
+  .paact .paact-deadline {font-size:.92rem}
+  .paact #terms {margin-block:.6rem}
+  .paact .paact-witness label {padding:.6rem .35rem;align-items:center;text-align:center;font-size:.92rem}
+  .paact .paact-witness label small {font-size:.8rem}
+  .paact .paact-witness input:checked+label strong::after {float:none;display:block}
+}
