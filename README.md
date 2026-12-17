@@ -1,6 +1,6 @@
 # Paacty
 
-[Home](index.html) · [Lenen](lenen.html) · [Protocol](protocol.html) · [PAACT 1.0](docs/PAACT-NL-1.0.pdf)
+[Home](index.html) · [Lenen](lenen.html) · [Het leenspel](leenspel.html) · [Protocol](protocol.html) · [PAACT 1.0](docs/PAACT-NL-1.0.pdf)
 
 Nederlandstalige, statische website voor **paacty.com**. De bonnen zijn fictief. De site verwerkt geen betalingen en vraagt geen persoonsgegevens. De bronbestanden staan op de lokale Git-branch `main`. Publicatie en de instellingen bij Hostnet zijn aparte stappen.
 
@@ -13,6 +13,19 @@ Dubbelklik op `index.html`. Alle pagina’s, afbeeldingen, scripts en lettertype
 - Vergroot de illustratie met het pictogram rechtsonder. Sluit met Escape. De volledige PNG wordt pas op verzoek geladen. De kleine WebP is voor schermen tot en met 700 CSS-pixels.
 - Open ‘Protocol’ en controleer de vijf uitkomsten. De webeditie bevat de proefbestanden van versie 1.0 zoals beschreven in het werkdocument. Bij openen via een lokaal bestand kan een browser de pdf direct tonen.
 - In het netwerkpaneel van Chrome horen bij de eerste weergave uitsluitend bestanden uit deze map te staan. Test ook op 375 pixels en met minder beweging ingeschakeld. De demo werkt zonder JavaScript. Voor confetti en de vergrote illustratie in een dialoog is JavaScript nodig.
+
+## Het leenspel lokaal testen
+
+Open [Het leenspel](leenspel.html) direct of via Home of Lenen. Het spel werkt met fictieve bedragen en heeft JavaScript nodig. Er is geen account, opslag van spelkeuzes of communicatie met een bank. Alle spelgegevens zitten in het geheugen van de pagina. Bij online gebruik ontvangt de webhost wel de normale aanvragen voor de pagina en de bijbehorende bestanden.
+
+| Plafond | Keuze | Route | Oordeel over de bon | Over | Sterren |
+| --- | --- | --- | --- | ---: | ---: |
+| € 0 | Zelf plakken | Pontje | Op tijd | € 35 | 3 |
+| € 15 | Op papier | Omfietsen | Onzeker | € 5 | 3 |
+| € 20 | Speelbank | Omfietsen | Op tijd | € 5 | 3 |
+| € 20 | Speelbank | Pontje | Op tijd | € 0 | 2 |
+
+Controleer ook dat je bij de papieren afspraak geen kaartje voor het pontje kunt kopen. Vraag na het oordeel om de exacte tijd. De aanvullende verklaring maakt de terugbetaling aantoonbaar op tijd. Bij de speelbank is 16.35 precies op de grens. Het bericht komt pas om 17.20 binnen. Herstart met Opnieuw om terug te gaan naar het standaardplafond van € 15.
 
 ## Nog in te vullen
 

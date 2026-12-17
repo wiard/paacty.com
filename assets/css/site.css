@@ -235,3 +235,6 @@ nav .nav-cta[aria-current] {background:var(--green)}
   .mast nav {font-size:.87rem;gap:.65rem}
   .mast .nav-cta {padding:.65rem .6rem}
 }
+
+.loan .game-link {display:flex;width:fit-content;margin:1.55rem auto 0;padding:.8rem 1.3rem}
+.loan .game-link span {font-size:1.3rem;line-height:1}
