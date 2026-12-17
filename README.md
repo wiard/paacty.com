@@ -1,6 +1,6 @@
 # Paacty
 
-[Home](index.html) · [Protocol](protocol.html) · [PAACT 0.9](docs/PAACT-NL-0.9.pdf)
+[Home](index.html) · [Lenen](lenen.html) · [Protocol](protocol.html) · [PAACT 1.0](docs/PAACT-NL-1.0.pdf)
 
 Nederlandstalige, statische website voor **paacty.com**. De bonnen zijn fictief. De site verwerkt geen betalingen en vraagt geen persoonsgegevens. De bronbestanden staan op de lokale Git-branch `main`. Publicatie en de instellingen bij Hostnet zijn aparte stappen.
 
@@ -8,14 +8,15 @@ Nederlandstalige, statische website voor **paacty.com**. De bonnen zijn fictief.
 
 Dubbelklik op `index.html`. Alle pagina’s, afbeeldingen, scripts en lettertypen staan in deze map. Je hebt geen server, pakketbeheerder of bouwstap nodig.
 
-- Open ‘Test de bonnen’. Wissel tussen A en B met een klik, een tik of met Tab en de pijltjestoetsen. Bon A toont ‘Op tijd!’ en bon B ‘We weten het niet zeker’. Beide gaan over dezelfde betaling. Op 17 december is 10:59:58 in Amsterdam gelijk aan 09:59:58 UTC.
+- Open [Lenen](lenen.html). Kies 23:59 en 00:01. De uitkomst wisselt tussen op tijd en te laat. De twee proeven in de pdf toetsen de grens op de seconde.
+- Open [Test de bonnen](index.html#bonnen). Wissel tussen A en B met een klik, een tik of met Tab en de pijltjestoetsen. Bon A toont ‘Op tijd!’ en bon B ‘We weten het niet zeker’. Beide gaan over dezelfde betaling. Op 17 december is 10:59:58 in Amsterdam gelijk aan 09:59:58 UTC.
 - Vergroot de illustratie met het pictogram rechtsonder. Sluit met Escape. De volledige PNG wordt pas op verzoek geladen. De kleine WebP is voor schermen tot en met 700 CSS-pixels.
-- Open ‘Protocol’ en controleer de vijf uitkomsten. De ongewijzigde pdf bevat de proefbestanden van versie 0.8 zoals beschreven in het werkdocument. Bij openen via een lokaal bestand kan een browser de pdf direct tonen.
+- Open ‘Protocol’ en controleer de vijf uitkomsten. De webeditie bevat de proefbestanden van versie 1.0 zoals beschreven in het werkdocument. Bij openen via een lokaal bestand kan een browser de pdf direct tonen.
 - In het netwerkpaneel van Chrome horen bij de eerste weergave uitsluitend bestanden uit deze map te staan. Test ook op 375 pixels en met minder beweging ingeschakeld. De demo werkt zonder JavaScript. Voor confetti en de vergrote illustratie in een dialoog is JavaScript nodig.
 
 ## Nog in te vullen
 
-1. **Contactadres**. Zoek in de drie HTML-bestanden naar `CONTACT_EMAIL`. Vervang de bijbehorende contacttekst door een mailto-link zodra het adres beschikbaar is. Er staat nu ‘Contact · e-mailadres volgt’.
+1. **Contactadres**. Zoek in de vier HTML-bestanden naar `CONTACT_EMAIL`. Vervang de bijbehorende contacttekst door een mailto-link zodra het adres beschikbaar is. Er staat nu ‘Contact · e-mailadres volgt’.
 2. **GitHub-eigenaar**. Gebruik hieronder de gebruikersnaam of organisatienaam die de repository beheert. Deze bepaalt ook het doel voor `www`.
 3. **Engels, eventueel later**. Zet vertalingen onder `en/`, met `lang="en"`, eigen metadata en relatieve verwijzingen naar `../assets/` en `../docs/`. Voeg de taalkeuze pas toe zodra er vertalingen zijn.
 
@@ -56,7 +57,7 @@ De adressen hieronder zijn op 17 december 2026 gecontroleerd in de [officiële G
 | paacty.com | AAAA | 2606:50c0:8001::153 |
 | paacty.com | AAAA | 2606:50c0:8002::153 |
 | paacty.com | AAAA | 2606:50c0:8003::153 |
-| www.paacty.com | CNAME | GITHUB_NAAM.github.io |
+| www.paacty.com | CNAME | wiard.github.io |
 
 De huidige TTL van 14400 seconden is vier uur. Houd rekening met bestaande caches. Controleer na het opslaan de uitkomst met deze opdrachten.
 

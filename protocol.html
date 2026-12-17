@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://paacty.com/protocol.html">
   <title>Het PAACT-protocol · Paacty</title>
-  <meta name="description" content="De afspraken, bewijsregels en tijdstippen van PAACT. Lees werkdocument 0.9 en bekijk de beslisregel.">
+  <meta name="description" content="De afspraken, bewijsregels en tijdstippen van PAACT. Lees werkdocument 1.0 en bekijk de beslisregel.">
   <meta name="theme-color" content="#fff9ee">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="stylesheet" href="assets/css/site.css">
@@ -32,12 +32,9 @@
     <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
     <a class="phase" href="#status">In ontwikkeling</a>
     <nav aria-label="Hoofdnavigatie">
-      <a class="wide" href="index.html#verhaal">Het verhaal</a>
-      <a href="index.html#bonnen"><span class="wide">Test de bonnen</span><span class="narrow">Bonnen</span></a>
-      <a class="wide" href="index.html#waarom">Waarom Paacty?</a>
-      <a class="nav-cta" href="index.html">Home
-        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
-      </a>
+      <a href="index.html">Home</a>
+      <a href="lenen.html">Lenen</a>
+      <a class="nav-cta" href="protocol.html" aria-current="page">Protocol</a>
     </nav>
   </header>
   <main id="inhoud" class="paper wrap">
@@ -58,7 +55,7 @@
       <p>Voor factuur F-104 telt de bijschrijving op de rekening van Studio Noord. Alleen de bank van de winkel mag die bevestigen. De partijen hebben afgesproken dat 10:00:00 UTC nog op tijd is.</p>
       <p>Neem alle mogelijke boekingsseconden en reken ze om naar UTC. <b>L</b> is de eerste mogelijke seconde, <b>U</b> de laatste. Bij een exact tijdstip zijn ze gelijk. <b>D</b> is de deadline en telt zelf mee.</p>
       <table>
-        <caption class="sr">Beslisregel uit PAACT 0.9, pagina 2</caption>
+        <caption class="sr">Beslisregel uit PAACT 1.0, pagina 2</caption>
         <thead><tr><th scope="col">Bewijs in het register</th><th scope="col">Status</th><th scope="col">Tijdigheid</th></tr></thead>
         <tbody>
           <tr><th scope="row">Geen bevestiging</th><td>Open</td><td>Onbekend</td></tr>
@@ -70,20 +67,25 @@
       </table>
       <p>Bij <a href="index.html#bonnen">bon A en bon B</a> staat de betaling vast. Alleen bon A geeft de boekingsseconde. Bon B noemt alleen de dag. Het geld kan die dag vóór of na de deadline zijn binnengekomen.</p>
     </section>
+    <section>
+      <h2>En als je een vriend iets voorschiet?</h2>
+      <p>In het tweede voorbeeld schiet Noor € 40 voor aan Daan. Ze spreken af dat Noor zelf mag bevestigen wanneer het geld binnen is. De tijdregel blijft dezelfde. <a href="lenen.html#proberen">Kies wanneer Daan terugbetaalt</a> en bekijk de uitkomst.</p>
+    </section>
     <section class="download">
-      <h2>Werkdocument 0.9</h2>
+      <h2>Werkdocument 1.0</h2>
       <p>Wiard Vasen · 17 december 2026 · Nederlands</p>
       <p>De proefbestanden zitten als bijlage in de pdf. Open de gedownloade pdf in een lezer met een bijlagenpaneel. Bijlage D beschrijft de proeven.</p>
-      <a class="button" download href="docs/PAACT-NL-0.9.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download PAACT 0.9 <small>PDF · 1,2 MB</small></a>
+      <a class="button" download href="docs/PAACT-NL-1.0.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download PAACT 1.0 <small>PDF · 855 kB</small></a>
     </section>
   </main>
   <footer>
     <div class="wrap">
-      <p class="notice" id="status"><span aria-hidden="true"></span>Paacty is in ontwikkeling. Je kunt nog niet via Paacty betalen.</p>
+      <p class="notice" id="status"><span aria-hidden="true"></span>Paacty is in ontwikkeling. Je kunt nog niet via Paacty betalen of afspraken vastleggen.</p>
       <div class="foot">
         <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+        <a href="lenen.html">Lenen</a>
         <a href="protocol.html">Het protocol</a>
-        <a href="docs/PAACT-NL-0.9.pdf" download>Werkdocument 0.9 (pdf)</a>
+        <a href="docs/PAACT-NL-1.0.pdf" download>Werkdocument 1.0 (pdf)</a>
         <!-- CONTACT_EMAIL: vervang de volgende span door een mailto-link zodra het adres bekend is. -->
         <span class="contact">Contact · e-mailadres volgt</span>
       </div>
