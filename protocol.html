@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://paacty.com/protocol.html">
+  <title>Het PAACT-protocol · Paacty</title>
+  <meta name="description" content="De afspraken, bewijsregels en tijdstippen van PAACT. Lees werkdocument 0.9 en bekijk de beslisregel.">
+  <meta name="theme-color" content="#fff9ee">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="Paacty">
+  <meta property="og:url" content="https://paacty.com/protocol.html">
+  <meta property="og:title" content="Paacty — Op tijd betaald. Het bewijs kwam later.">
+  <meta property="og:description" content="Paacty legt vast wanneer het geld binnen was en wanneer de winkel dat wist.">
+  <meta property="og:image" content="https://paacty.com/assets/img/paacty-hero.png">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="Noor betaalt bij Studio Noord. De bank bevestigt de betaling negen seconden later.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Paacty — Op tijd betaald. Het bewijs kwam later.">
+  <meta name="twitter:description" content="Paacty legt vast wanneer het geld binnen was en wanneer de winkel dat wist.">
+  <meta name="twitter:image" content="https://paacty.com/assets/img/paacty-hero.png">
+  <meta name="twitter:image:alt" content="Noor, de winkelier en het bericht van de bank.">
+</head>
+<body class="protocol">
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+  <header class="mast wrap">
+    <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+    <a class="phase" href="#status">In ontwikkeling</a>
+    <nav aria-label="Hoofdnavigatie">
+      <a class="wide" href="index.html#verhaal">Het verhaal</a>
+      <a href="index.html#bonnen"><span class="wide">Test de bonnen</span><span class="narrow">Bonnen</span></a>
+      <a class="wide" href="index.html#waarom">Waarom Paacty?</a>
+      <a class="nav-cta" href="index.html">Home
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </a>
+    </nav>
+  </header>
+  <main id="inhoud" class="paper wrap">
+    <a class="more" href="index.html"><span aria-hidden="true">←</span> Terug naar Noor</a>
+    <h1>Het PAACT-protocol</h1>
+    <p class="lead">Wanneer stond het geld op de rekening? En wanneer stond de bevestiging in het register? Bij Noor liggen die momenten negen seconden uit elkaar. Als we zeggen dat de winkel het wist, bedoelen we dat de bevestiging in het register stond.</p>
+    <section>
+      <h2>Protocol for Actors, Agreements, Context and Time</h2>
+      <dl class="terms">
+        <div><dt>Actors</dt><dd>De partijen die verklaringen afgeven.</dd></div>
+        <div><dt>Agreements</dt><dd>De afspraken die bepalen welke verklaringen tellen.</dd></div>
+        <div><dt>Context</dt><dd>De namen en regels waarbinnen dat gebeurt.</dd></div>
+        <div><dt>Time</dt><dd>Het verschil tussen wanneer iets gebeurde en wanneer het werd vastgelegd.</dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>Wanneer is de betaling op tijd?</h2>
+      <p>Voor factuur F-104 telt de bijschrijving op de rekening van Studio Noord. Alleen de bank van de winkel mag die bevestigen. De partijen hebben afgesproken dat 10:00:00 UTC nog op tijd is.</p>
+      <p>Neem alle mogelijke boekingsseconden en reken ze om naar UTC. <b>L</b> is de eerste mogelijke seconde, <b>U</b> de laatste. Bij een exact tijdstip zijn ze gelijk. <b>D</b> is de deadline en telt zelf mee.</p>
+      <table>
+        <caption class="sr">Beslisregel uit PAACT 0.9, pagina 2</caption>
+        <thead><tr><th scope="col">Bewijs in het register</th><th scope="col">Status</th><th scope="col">Tijdigheid</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Geen bevestiging</th><td>Open</td><td>Onbekend</td></tr>
+          <tr><th scope="row">Bevestiging zonder deadline</th><td>Betaald</td><td>Niet van toepassing</td></tr>
+          <tr><th scope="row">U ≤ D</th><td>Betaald</td><td>Op tijd</td></tr>
+          <tr><th scope="row">L &gt; D</th><td>Betaald</td><td>Te laat</td></tr>
+          <tr><th scope="row">L ≤ D &lt; U, of tijd onbekend</th><td>Betaald</td><td>Onzeker</td></tr>
+        </tbody>
+      </table>
+      <p>Bij <a href="index.html#bonnen">bon A en bon B</a> staat de betaling vast. Alleen bon A geeft de boekingsseconde. Bon B noemt alleen de dag. Het geld kan die dag vóór of na de deadline zijn binnengekomen.</p>
+    </section>
+    <section class="download">
+      <h2>Werkdocument 0.9</h2>
+      <p>Wiard Vasen · 17 december 2026 · Nederlands</p>
+      <p>De proefbestanden zitten als bijlage in de pdf. Open de gedownloade pdf in een lezer met een bijlagenpaneel. Bijlage D beschrijft de proeven.</p>
+      <a class="button" download href="docs/PAACT-NL-0.9.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download PAACT 0.9 <small>PDF · 1,2 MB</small></a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p class="notice" id="status"><span aria-hidden="true"></span>Paacty is in ontwikkeling. Je kunt nog niet via Paacty betalen.</p>
+      <div class="foot">
+        <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+        <a href="protocol.html">Het protocol</a>
+        <a href="docs/PAACT-NL-0.9.pdf" download>Werkdocument 0.9 (pdf)</a>
+        <!-- CONTACT_EMAIL: vervang de volgende span door een mailto-link zodra het adres bekend is. -->
+        <span class="contact">Contact · e-mailadres volgt</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
