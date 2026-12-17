@@ -159,7 +159,8 @@ Dubbelklik op [index.html](index.html). Alle pagina's, afbeeldingen, scripts en 
 - Open [Test de bonnen](index.html#bonnen). Wissel tussen A en B met een klik, een tik, of met Tab en de pijltjestoetsen. Bon A toont 'Op tijd!' en bon B 'We weten het niet zeker'. Beide gaan over dezelfde betaling. Op 17 december is 10:59:58 in Amsterdam gelijk aan 09:59:58 UTC.
 - Vergroot de illustratie met het pictogram rechtsonder en sluit met Escape. De volledige PNG wordt pas op verzoek geladen. De kleine WebP is voor schermen tot en met 700 CSS-pixels.
 - Open [Samen](samen.html) en volg de link naar de proef. Controleer of de download vier bladen met versie 01.2 bevat. Controleer op blad 1 de kolommen Wederdienst en Druk.
-- Klik op **Maak een afspraak · Demo**. Kies in de [buurttuin](afspraak.html) Gouden Bij of Groene Uil. Probeer beide voorbeelden en kijk wie de ontvangst bevestigt. Er wordt niets verstuurd of opgeslagen.
+- Klik op [Sluit een paact](paact.html) en doorloop de vier stappen. Pas als beide vakjes zijn aangevinkt, sluit het paact.
+- Kies in de [buurttuin](afspraak.html) Gouden Bij of Groene Uil. Probeer beide voorbeelden en kijk wie de ontvangst bevestigt. Er wordt niets verstuurd of opgeslagen.
 - Klik op **Koppel je bank · Demo** op de voorpagina. Kies in de [bankdemo](bank.html) eerst Zonbank (op tijd) en daarna Maanbank (tijdstip onzeker). De demo gebruikt alleen fictieve gegevens, zonder bankverbinding of opslag.
 - Open [Geld](geld.html). Deze uitleg bevat alleen fictieve voorbeelden. De lokale proefapp en de bestandslezer blijven buiten de webmap.
 - Open [Protocol](protocol.html) en controleer de negen begrippen, drie soorten tijd en de vijf uitkomsten. De webeditie bevat de proefbestanden van versie 1.0, zoals beschreven in het werkdocument. Bij openen als lokaal bestand kan een browser de pdf direct tonen.

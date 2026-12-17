@@ -9,8 +9,11 @@
   <meta name="theme-color" content="#fff9ee">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="stylesheet" href="assets/css/site.css">
-  <link rel="stylesheet" href="assets/css/bank.css?v=2">
-  <script defer src="assets/js/bonnen.js"></script>
+  <link rel="stylesheet" href="assets/css/bank.css?v=3">
+  <link rel="stylesheet" href="assets/css/paact.css">
+  <script defer src="assets/js/confetti.js"></script>
+  <script defer src="assets/js/bonnen.js?v=2"></script>
+  <script defer src="assets/js/paact.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="nl_NL">
   <meta property="og:site_name" content="Paacty">
@@ -46,12 +49,8 @@
       <h1 id="kop"><svg class="rays" aria-hidden="true" viewBox="0 0 64 68"><path d="M56 23 48 4M34 36 8 21M28 56 5 61"/></svg>Op tijd betaald.<br><span>Het bewijs kwam <span class="marked">later.<svg aria-hidden="true" viewBox="0 0 220 23" preserveAspectRatio="none"><path fill="currentColor" d="M3 17Q99 -7 210 9Q224 14 213 19Q112 10 8 23Q0 24 3 17Z"/></svg></span></span></h1>
       <p>Met Paacty maak je samen afspraken over hulp, tijd, spullen of geld. <span>Jullie kiezen wie bevestigt dat het gelukt is.</span></p>
       <div class="demo-actions">
-        <a class="demo-launch partner-launch" href="afspraak.html">
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <circle cx="9" cy="8" r="4"/>
-            <path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M16 4a4 4 0 0 1 0 8m2 2a5 5 0 0 1 4 5v2"/>
-          </svg>
-          <span>Maak een afspraak</span> <small>Demo</small>
+        <a class="demo-launch partner-launch" href="paact.html">
+          <span aria-hidden="true">🤝</span> Sluit een paact <small>Demo</small>
         </a>
         <a class="demo-launch bank-launch" href="bank.html">
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -157,6 +156,7 @@
     <dialog aria-label="De aankoop van Noor">
       <button type="button" aria-label="Sluiten" autofocus>×</button>
     </dialog>
+    <dialog id="paact-dialog" class="paact" aria-label="Sluit een paact · Demo"></dialog>
   </main>
   <footer>
     <div class="wrap">

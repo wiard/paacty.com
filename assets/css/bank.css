@@ -27,18 +27,22 @@
 .demo-launch:hover {color:white;filter:brightness(1.05)}
 .demo-launch:active {transform:translateY(3px);box-shadow:0 2px #980e1a}
 .partner-launch {
-  background:linear-gradient(#23b99c,#00826d 42%,#006352 88%,#00856f);
-  border-color:#006756;text-shadow:0 1px 2px #004a3b;
-  box-shadow:inset 0 2px 3px #ffffff80,0 5px #004639,0 10px 15px -4px #0067564f;
+  background:linear-gradient(#c0f669,#8ae353 40%,#62cf5a 74%,#43b956 93%,#81e766);
+  color:#102f20;border-color:#228445;text-shadow:0 1px 1px #e8ffd899;
+  box-shadow:inset 0 2px 3px #ffffff80,0 5px var(--green),0 10px 15px -4px #0067564f;
   gap:.35em;
 }
-.partner-launch span {font-size:.87em}
+.partner-launch span {font-size:1.16em}
 .partner-launch small {color:var(--green)}
-.partner-launch:active {box-shadow:0 2px #004639}
+.partner-launch:hover {color:#102f20}
+.partner-launch:active {box-shadow:0 2px var(--green)}
 @media (prefers-reduced-motion:no-preference) {
   .demo-launch::after {animation:shine 1.05s .45s ease-in-out}
   .demo-launch:is(:hover,:focus-visible)::after {animation:shine .8s ease-in-out 2}
   @keyframes shine {to {transform:translateX(510%) skewX(-24deg)}}
+}
+@media (max-width:700px) {
+  .demo-actions {flex-direction:column;align-items:center}
 }
 @media (min-width:56rem) {
   .home-intro h1 {font-size:min(6vw,4.9rem)}
