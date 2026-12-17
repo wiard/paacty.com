@@ -4,11 +4,11 @@
 
 [Home](index.html) · [Lenen](lenen.html) · [Het leenspel](leenspel.html) · [Protocol](protocol.html) · [PAACT 1.0 (pdf)](docs/PAACT-NL-1.0.pdf)
 
-Dit is de broncode van de Nederlandstalige, statische website [paacty.com](https://paacty.com). De site laat zien wat Paacty is en wat het protocol PAACT doet, aan de hand van fictieve voorbeelden. De site verwerkt geen betalingen. De demonstraties vragen geen persoonsgegevens. De webhost ontvangt bij een bezoek wel de gebruikelijke verzoeken voor webbestanden.
+Dit is de broncode van de Nederlandstalige, statische website [paacty.com](https://paacty.com). De site laat zien wat Paacty is en wat het protocol PAACT doet, aan de hand van fictieve voorbeelden. De site verwerkt geen betalingen. De demonstraties vragen geen persoonsgegevens en gebruiken geen trackers of cookies. De webhost ontvangt bij een bezoek wel de gebruikelijke verzoeken voor webbestanden.
 
 > **In ontwikkeling.** Je kunt nog niet via Paacty betalen, lenen of afspraken vastleggen. Alle bedragen, bonnen en personen op deze site zijn fictief.
 
-[In het kort](#in-het-kort) · [Begrippen](#de-ontologie-van-paact) · [Worlds](#paacty-als-economie-van-vertrouwen) · [Planning](#planning) · [Lokaal bekijken](#lokaal-bekijken) · [Publiceren](#publiceren-via-github-pages)
+[In het kort](#in-het-kort) · [Begrippen](#de-ontologie-van-paact) · [Worlds](#paacty-als-economie-van-vertrouwen) · [Planning](#planning) · [Lokaal bekijken](#de-website-lokaal-bekijken) · [Publiceren](PUBLICEREN.md)
 
 ---
 
@@ -112,10 +112,10 @@ Beide Trust-proeven zijn lokaal herhaald met fictieve gegevens. De pakketten zij
 ### Uitgangspunten voor het spel
 
 - Geen verplichte echte naam, e-mail of telefoonnummer.
-- Een eigen sleutel per avatar. De technische proef heeft nog geen herstelmogelijkheid.
+- Een eigen sleutel per avatar. Een herstelcode is een ontwerpwens. De technische proef heeft nog geen herstelmogelijkheid.
 - Geen openbare schuldgeschiedenis als standaard. De speler kiest wat zichtbaar is.
 - Geen automatische koppeling tussen avatars van dezelfde persoon.
-- De huidige proef gebruikt fictieve gegevens en voert geen kredietbeoordeling uit.
+- Het ontwerp houdt spelreputatie gescheiden van kredietbeoordeling. De huidige proef gebruikt alleen fictieve gegevens.
 - Spelpunten hebben geen waarde buiten het spel en zijn niet te kopen of in te wisselen.
 - AI-agenten zijn altijd herkenbaar als agent.
 
@@ -145,108 +145,40 @@ Een eventuele betaaldienst in euro’s valt buiten deze spelproef en de huidige 
 
 ---
 
-## Lokaal bekijken
+## De website lokaal bekijken
 
-Dubbelklik op [index.html](index.html). Alle pagina’s, afbeeldingen, scripts en lettertypen staan in deze map. Je hebt geen server, pakketbeheerder of bouwstap nodig.
+Dubbelklik op [index.html](index.html). Alle pagina's, afbeeldingen, scripts en lettertypen staan in deze map. Je hebt geen server, pakketbeheerder of bouwstap nodig.
 
 - Open [Lenen](lenen.html). Kies 23:59 en 00:01. De uitkomst wisselt tussen op tijd en te laat. De twee proeven in de pdf toetsen de grens op de seconde.
-- Open [Test de bonnen](index.html#bonnen). Wissel tussen A en B met een klik, een tik of met Tab en de pijltjestoetsen. Bon A toont ‘Op tijd!’ en bon B ‘We weten het niet zeker’. Beide gaan over dezelfde betaling. Op 17 december is 10:59:58 in Amsterdam gelijk aan 09:59:58 UTC.
-- Vergroot de illustratie met het pictogram rechtsonder. Sluit met Escape. De volledige PNG wordt pas op verzoek geladen. De kleine WebP is voor schermen tot en met 700 CSS-pixels.
-- Open [Protocol](protocol.html) en controleer de vijf uitkomsten. De webeditie bevat de proefbestanden van versie 1.0 zoals beschreven in het werkdocument. Bij openen via een lokaal bestand kan een browser de pdf direct tonen.
-- In het netwerkpaneel van Chrome horen bij de eerste weergave uitsluitend bestanden uit deze map te staan. Test ook op 375 pixels en met minder beweging ingeschakeld. De bonnen op de homepage werken ook zonder JavaScript. Voor confetti en de vergrote illustratie in een dialoog is JavaScript nodig.
+- Open [Test de bonnen](index.html#bonnen). Wissel tussen A en B met een klik, een tik, of met Tab en de pijltjestoetsen. Bon A toont 'Op tijd!' en bon B 'We weten het niet zeker'. Beide gaan over dezelfde betaling. Op 17 december is 10:59:58 in Amsterdam gelijk aan 09:59:58 UTC.
+- Vergroot de illustratie met het pictogram rechtsonder en sluit met Escape. De volledige PNG wordt pas op verzoek geladen. De kleine WebP is voor schermen tot en met 700 CSS-pixels.
+- Open [Protocol](protocol.html) en controleer de vijf uitkomsten. De webeditie bevat de proefbestanden van versie 1.0, zoals beschreven in het werkdocument. Bij openen als lokaal bestand kan een browser de pdf direct tonen.
+- In het netwerkpaneel van Chrome horen bij de eerste weergave uitsluitend bestanden uit deze map te staan. Test ook op 375 pixels breed en met minder beweging ingeschakeld. De bonnen op de homepage werken zonder JavaScript. Voor confetti en de vergrote illustratie in een dialoog is JavaScript nodig.
 
-## Het leenspel lokaal testen
+### Het leenspel testen
 
-Open [Het leenspel](leenspel.html) direct of via Home of Lenen. Het spel werkt met fictieve bedragen en heeft JavaScript nodig. Er is geen account, opslag van spelkeuzes of communicatie met een bank. Alle spelgegevens zitten in het geheugen van de pagina. Bij online gebruik ontvangt de webhost wel de normale aanvragen voor de pagina en de bijbehorende bestanden.
+Open [Het leenspel](leenspel.html) direct, of via Home of Lenen. Het spel werkt met fictieve bedragen en heeft JavaScript nodig. Er is geen account, geen opslag van spelkeuzes en geen communicatie met een bank. Alle spelgegevens zitten in het geheugen van de pagina. Bij online gebruik ontvangt de webhost wel de gewone aanvragen voor de pagina en de bijbehorende bestanden.
 
 | Plafond | Keuze | Route | Oordeel over de bon | Over | Sterren |
-| --- | --- | --- | --- | ---: | ---: |
+|---|---|---|---|---:|---:|
 | € 0 | Zelf plakken | Pontje | Op tijd | € 35 | 3 |
 | € 15 | Op papier | Omfietsen | Onzeker | € 5 | 3 |
 | € 20 | Speelbank | Omfietsen | Op tijd | € 5 | 3 |
 | € 20 | Speelbank | Pontje | Op tijd | € 0 | 2 |
 
-Controleer ook dat je bij de papieren afspraak geen kaartje voor het pontje kunt kopen. Vraag na het oordeel om de exacte tijd. De aanvullende verklaring maakt de terugbetaling aantoonbaar op tijd. Bij de speelbank is 16:35 precies op de grens. Het bericht komt pas om 17:20 binnen. Herstart met Opnieuw om terug te gaan naar het standaardplafond van € 15.
+Controleer ook dat je bij de papieren afspraak geen kaartje voor het pontje kunt kopen. Vraag na het oordeel om de exacte tijd. De aanvullende verklaring maakt de terugbetaling aantoonbaar op tijd. Bij de speelbank ligt 16.35 precies op de grens, en het bericht komt pas om 17.20 binnen. Met Opnieuw ga je terug naar het standaardplafond van € 15.
 
-## Onderhoud
+## Nog in te vullen
 
-- Vind de contacttekst in de HTML-bestanden met `git grep -l CONTACT_EMAIL -- '*.html'`. Vervang de bijbehorende contacttekst door een mailto-link zodra het adres beschikbaar is. Er staat nu ‘Contact · e-mailadres volgt’.
-- Plaats een eventuele Engelse vertaling onder `en/` met `lang="en"`, eigen metadata en relatieve verwijzingen naar `../assets/` en `../docs/`. Voeg de taalkeuze pas toe zodra er vertalingen zijn.
+- **Contactadres.** Zoek in de HTML-bestanden naar `CONTACT_EMAIL` met `git grep -l CONTACT_EMAIL -- '*.html'` en vervang de contacttekst door een mailto-link zodra het adres beschikbaar is. Er staat nu 'Contact · e-mailadres volgt'.
+- **Engelse versie, eventueel later.** Zet vertalingen onder `en/`, met `lang="en"`, eigen metadata en relatieve verwijzingen naar `../assets/` en `../docs/`. Voeg een taalkeuze pas toe zodra er vertalingen zijn.
 
-## Publiceren via GitHub Pages
+## Publiceren
 
-### Bestaande site bijwerken
+De stappen voor GitHub Pages, de DNS bij Hostnet, HTTPS en de doorverwijzing van paacty.nl staan in [PUBLICEREN.md](PUBLICEREN.md).
 
-De openbare repository is [wiard/paacty.com](https://github.com/wiard/paacty.com). GitHub Pages publiceert de hoofdmap van `main`. Controleer vóór publicatie de gewijzigde bestanden en eventuele pdf-bijlagen. Houd privésleutels, databases en echte spelgeschiedenissen buiten de repository.
+## Materiaal en licenties
 
-Voer vanuit de lokale projectmap de controles uit. Dit voorbeeld publiceert alleen de README. Controleer vooraf ook welke lokale commits nog op publicatie wachten.
-
-```sh
-git status --short --branch
-git log --oneline origin/main..HEAD
-git diff -- README.md
-git add -- README.md
-git diff --cached --check
-git diff --cached --stat
-git commit -m "Werk de projectuitleg bij" -- README.md
-git push origin main
-```
-
-Controleer daarna de [publicatie](https://github.com/wiard/paacty.com/actions), [paacty.com](https://paacty.com/), [www.paacty.com](https://www.paacty.com/) en de [pdf](docs/PAACT-NL-1.0.pdf).
-
-### Instellingen bij herstel
-
-De koppeling bestaat al. De onderstaande gegevens zijn bedoeld voor controle of herstel.
-
-- De remote `origin` hoort bij `https://github.com/wiard/paacty.com.git`. Alleen als de remote ontbreekt, voeg je die toe met `git remote add origin https://github.com/wiard/paacty.com.git`.
-- Bij [Settings → Pages](https://github.com/wiard/paacty.com/settings/pages) staat de [publicatiebron](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) op **Deploy from a branch**, **main**, **/ (root)**.
-- **Custom domain** is `paacty.com`. Het bestand [CNAME](CNAME) bevat die domeinnaam. [.nojekyll](.nojekyll) zorgt dat GitHub de statische bestanden direct publiceert.
-- Het domein is [geverifieerd voor het account wiard](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages). Bewaar het TXT-record voor `_github-pages-challenge-wiard.paacty.com` bij Hostnet.
-
-### DNS bij Hostnet
-
-Voor een gewone websitewijziging kan de DNS blijven staan. Exporteer vóór een eventuele DNS-wijziging de huidige zone via **Mijn Hostnet → Diensten → paacty.com → DNS wijzigen**. Zie [Hostnet over DNS wijzigen](https://helpdesk.hostnet.nl/hc/nl-nl/articles/360014581437-DNS-wijzigen).
-
-- Houd het hoofddomein en `www` vrij van conflicterende webadressen. Schakel overeenkomstige standaardrecords uit als Hostnet dat vereist. Laat geen wildcard naar GitHub Pages wijzen.
-- Laat SPF, DMARC, DKIM, MX en andere mailinstellingen intact. Laat bij verhuizing van het webadres ook het [SPF-mechanisme a](https://www.rfc-editor.org/rfc/rfc7208.html#section-5.3) beoordelen. Een algemene DNS-template kan bestaande instellingen overschrijven.
-- De [GitHub Pages-handleiding](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) vermeldt de volgende adressen. Dit is een referentietabel. De werkende configuratie op 17 december 2026 gebruikte voor het hoofddomein één A-record, `185.199.108.153`, en geen AAAA-record. Het CNAME-doel voor `www` is `wiard.github.io`.
-
-| Recordnaam | Type | Inhoud |
-| --- | --- | --- |
-| paacty.com | A | 185.199.108.153 |
-| paacty.com | A | 185.199.109.153 |
-| paacty.com | A | 185.199.110.153 |
-| paacty.com | A | 185.199.111.153 |
-| paacty.com | AAAA | 2606:50c0:8000::153 |
-| paacty.com | AAAA | 2606:50c0:8001::153 |
-| paacty.com | AAAA | 2606:50c0:8002::153 |
-| paacty.com | AAAA | 2606:50c0:8003::153 |
-| www.paacty.com | CNAME | wiard.github.io |
-
-Een TTL van 14400 seconden is vier uur. Met deze opdrachten controleer je de DNS-antwoorden.
-
-```sh
-dig +short paacty.com A
-dig +short paacty.com AAAA
-dig +short www.paacty.com CNAME
-```
-
-### HTTPS en paacty.nl
-
-**Enforce HTTPS** is ingeschakeld voor GitHub Pages. Controleer na herstel van de domeinkoppeling of het certificaat voor beide adressen geldig is en of HTTP via een doorverwijzing eindigt op HTTPS.
-
-```sh
-curl -fsSIL http://paacty.com/
-curl -fsSIL http://www.paacty.com/
-curl -fsSI https://paacty.com/docs/PAACT-NL-1.0.pdf
-```
-
-Voor een eventuele doorverwijzing van **paacty.nl** kun je in [Mijn Hostnet](https://helpdesk.hostnet.nl/hc/nl-nl/articles/360015283298-Hoe-kan-ik-de-functie-domeinnaam-doorsturen-instellen) een permanente [301-omleiding](https://helpdesk.hostnet.nl/hc/nl-nl/articles/360014825697-Doorsturen-met-de-functie-domeinnaam-doorsturen) naar `https://paacty.com/` instellen. Test beide .nl-adressen met en zonder www via HTTP en HTTPS. Voor HTTPS op de .nl-adressen moet de doorstuurdienst ook die namen met een geldig certificaat bedienen.
-
-## Materiaal
-
-De winkelscène komt uit figuur 1 van de door Wiard aangeleverde pdf. De PNG en beide WebP-bestanden zijn afgeleid van de ingesloten JPEG van 1536 × 1024 pixels. De site laat uitsneden van dezelfde afbeelding zien. De deelafbeelding is de volledige PNG. Het woordmerk en de tekst gebruiken lokaal opgeslagen [Fredoka](assets/fonts/fredoka-OFL.txt) en [Nunito](assets/fonts/nunito-OFL.txt) met de SIL Open Font License.
-
-## Licentie
-
-© Wiard Vasen. De keuze van een licentie voor de eigen code en het werkdocument staat nog open. De lettertypen hebben hun eigen licenties, zoals vermeld onder Materiaal.
+- De winkelscène komt uit figuur 1 van het werkdocument. De PNG en beide WebP-bestanden zijn afgeleid van de ingesloten afbeelding van 1536 × 1024 pixels. De site gebruikt uitsneden van dezelfde afbeelding. De deelafbeelding is de volledige PNG.
+- Het woordmerk en de tekst gebruiken lokaal opgeslagen [Fredoka](assets/fonts/fredoka-OFL.txt) en [Nunito](assets/fonts/nunito-OFL.txt), onder de SIL Open Font License.
+- © Wiard Vasen voor PAACT en Paacty. Een licentie voor de code en het werkdocument volgt nog.
