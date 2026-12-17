@@ -21,7 +21,7 @@ function celebrate() {
   }
 }
 
-// Native radioknoppen houden beide bonnen ook zonder JavaScript bruikbaar.
+// Native radioknoppen houden beide keuzes ook zonder JavaScript bruikbaar.
 demo.addEventListener('change', event => {
   const id = event.target.value;
   outcome.textContent = document.querySelector('#bon-' + id).innerText;
@@ -30,7 +30,7 @@ demo.addEventListener('change', event => {
 
 const expand = document.querySelector('.expand');
 const viewer = document.querySelector('dialog');
-if (viewer.showModal) {
+if (expand && viewer?.showModal) {
   expand.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();

@@ -193,3 +193,45 @@ thead th {font-weight:900;background:var(--peach)}
   td:nth-child(2) {white-space:nowrap}
   .paper .button {font-size:.95rem;border-radius:20px}
 }
+
+/* Voorschieten */
+nav [aria-current]:not(.nav-cta) {text-decoration:underline .18em var(--gold);text-underline-offset:.35em}
+nav .nav-cta[aria-current] {background:var(--green)}
+.noor {background:var(--poster) 16.65% 29% / 540% auto no-repeat}
+.noor::before {content:none}
+.loan .intro .kicker {font-size:.84rem;margin:0 auto 1rem}
+.loan .intro h1 {font-size:clamp(1.7rem,8vw,4.6rem)}
+.loan .rays {left:-.87em}
+.loan .timeline h2 {align-self:center;font-size:clamp(1.35rem,2.4vw,2rem)}
+.loan .timeline p {max-width:29ch;text-wrap:pretty}
+.loan .timeline .noor {border:3px solid white}
+.loan .verdict {margin-bottom:2.5rem;flex-direction:row}
+.loan .experiment {padding-block:3.75rem}
+.loan .outcomes {min-height:9.25rem}
+.loan .try label {font-size:1.55rem;font-variant-numeric:tabular-nums}
+.loan .try small {font-size:1rem}
+.loan #bon-b h3 {font-size:1.6rem}
+.friends,.boundary {max-width:1020px;padding:clamp(1.4rem,3vw,2.6rem);border-radius:1.7rem;background:#e0f1e8}
+.friends {display:flex;align-items:center;gap:2rem;margin-bottom:4rem}
+.friends .prop {margin:0;flex:none;box-shadow:0 0 0 4px white}
+.friends h2 {font-size:clamp(1.6rem,3vw,2.2rem)}
+.friends p {font-size:1.1rem;margin-top:.7rem}
+.friends .more {margin-top:.7rem}
+.boundary {font:600 clamp(1.45rem,2.5vw,2rem)/1.22 var(--display);text-align:center;text-wrap:balance;color:var(--green)}
+@media(min-width:701px) {
+  .loan .timeline {margin-top:4.25rem;margin-bottom:1.35rem}
+  .loan .why {padding-block:4rem}
+}
+@media(max-width:700px) {
+  .friends {display:grid;gap:1rem}
+  .loan .rays {display:none}
+  .loan .timeline {margin-top:.25rem}
+  .loan .timeline h2 {align-self:end}
+  .loan .why {padding-block:3rem}
+  .loan .intro {padding-bottom:2rem}
+}
+@media(max-width:385px) {
+  .mast .brand {font-size:1.75rem}
+  .mast nav {font-size:.87rem;gap:.65rem}
+  .mast .nav-cta {padding:.65rem .6rem}
+}
