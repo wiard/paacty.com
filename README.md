@@ -1,130 +1,147 @@
 # Paacty
 
-[Website](https://paacty.com/) · [Het verhaal van Noor](index.html) · [Lenen](lenen.html) · [Speel het leenspel](leenspel.html) · [Protocol](protocol.html) · [Werkdocument 1.0 (pdf)](docs/PAACT-NL-1.0.pdf)
+**Je begint met niets. Behalve het vertrouwen van een ander.**
+
+[Home](index.html) · [Lenen](lenen.html) · [Het leenspel](leenspel.html) · [Protocol](protocol.html) · [PAACT 1.0 (pdf)](docs/PAACT-NL-1.0.pdf)
+
+Dit is de broncode van de Nederlandstalige, statische website [paacty.com](https://paacty.com). De site laat zien wat Paacty is en wat het protocol PAACT doet, aan de hand van fictieve voorbeelden. De site verwerkt geen betalingen. De demonstraties vragen geen persoonsgegevens. De webhost ontvangt bij een bezoek wel de gebruikelijke verzoeken voor webbestanden.
+
+> **In ontwikkeling.** Je kunt nog niet via Paacty betalen, lenen of afspraken vastleggen. Alle bedragen, bonnen en personen op deze site zijn fictief.
 
 [In het kort](#in-het-kort) · [Begrippen](#de-ontologie-van-paact) · [Worlds](#paacty-als-economie-van-vertrouwen) · [Planning](#planning) · [Lokaal bekijken](#lokaal-bekijken) · [Publiceren](#publiceren-via-github-pages)
 
+---
+
 ## In het kort
 
-**PAACT** staat voor *Protocol for Actors, Agreements, Context and Time*. Het beschrijft hoe je een afspraak vastlegt, wiens verklaring meetelt en hoe je later controleert waarop een beslissing berustte.
+| | Wat het is |
+|---|---|
+| **PAACT** | *Protocol for Actors, Agreements, Context and Time*. Een voorstel voor een open protocol voor afspraken en vertrouwen. Het legt vast wie wat heeft afgesproken, wie mag verklaren dat de afspraak is nagekomen, en welke informatie een beslissing onderbouwde. |
+| **Paacty** | De website waarop je PAACT uitprobeert. Het plan is een speleconomie waarin mensen onder een pseudoniem afspraken maken en vertrouwen opbouwen. |
 
-**Paacty** laat je dat uitproberen. Vergelijk twee betaalbonnen, kijk wat er gebeurt als Daan een voorschot terugbetaalt of speel het leenspel. De voorbeelden zijn fictief. De site voert geen betalingen uit en verstrekt geen leningen.
+PAACT verplaatst zelf geen geld en geen goederen. Met de regels, de relevante geschiedenis en het bijbehorende bewijs kan een controleur een eerder oordeel narekenen.
 
-De volgende onderzoeksvraag is of twee spelers onder een pseudoniem zelf afspraken kunnen maken die een derde kan controleren. De proef **Trust** voor twee spelers is in ontwikkeling. Het huidige leenspel speel je alleen.
+## De vraag waar het mee begon
 
-## De vraag van Noor
+Noor moet € 24,50 betalen, uiterlijk om 10.00.00 uur UTC. De bank schrijft het bedrag om 09.59.58 bij. Het bewijs bereikt de winkel om 10.00.07.
 
-Noor koopt een mok bij Studio Noord voor € 24,50. De winkel wil het geld uiterlijk om 10.00 uur op de rekening hebben. Om tien uur staat de factuur nog open. Heeft Noor te laat betaald?
-
-| Tijd op 17 december 2026 (UTC) | Wat gebeurt er? |
-| --- | --- |
-| 09:59:58 | De bank schrijft het geld bij op de rekening van Studio Noord. |
-| 10:00:00 | De winkel controleert het register. Daar staat alleen het betaalverzoek. |
-| 10:00:07 | De bevestiging van de bank komt in het register. |
-
-**Noor heeft op tijd betaald.** Om tien uur kon de winkel dat nog niet uit het register afleiden. Bewijst de bon alleen de boekdag, dan blijft de betaling bevestigd en de tijdigheid onzeker. [Vergelijk beide bonnen](index.html#bonnen).
-
-Bij een [voorschot onder vrienden](lenen.html) kunnen Noor en Daan vooraf afspreken dat Noors eigen ontvangstverklaring volstaat. Dezelfde tijdregel werkt dan met een andere bron.
+Om tien uur stond alleen het betaalverzoek in het register. Toch betaalde Noor op tijd. Beide uitspraken zijn waar. PAACT bewaart ze allebei, en laat zien hoe de precisie van het bewijs bepaalt welk oordeel mogelijk is. Bij deze betaling toont bon A de precieze seconde en is de uitkomst ‘op tijd’. Bon B vermeldt alleen de dag. De deadline valt binnen die dag, dus blijft de tijdigheid onzeker. [Vergelijk beide bonnen](index.html#bonnen). Het werkdocument [PAACT 1.0](docs/PAACT-NL-1.0.pdf) werkt dit uit, met een proef die iedereen kan herhalen.
 
 ## De ontologie van PAACT
 
 ### Negen begrippen
 
 | Begrip | Betekenis | Voorbeeld |
-| --- | --- | --- |
-| Namespace | Een domein waarbinnen namen betekenis hebben | `klanten` |
-| Avatar | De naam waaronder een partij optreedt | `klanten/noor` |
-| World | Een versie van de regels voor een bepaald soort afspraken | `studio-noord/facturen/v2` |
-| Afspraak | Wat de partijen vastleggen, inclusief bedrag, termijn en toegelaten bron | Factuur F-104 |
-| Bron | De avatar van wie een verklaring voor deze afspraak telt | De bank van Studio Noord |
-| Bewijs | Het oorspronkelijke bericht waartegen je een verklaring kunt controleren | De bevestiging van de bijschrijving |
-| Transition | Een genummerde stap in de geschiedenis van een afspraak | `requested`, `paid` of `supplement` |
-| Register | De opslag die de stappen in volgorde vastlegt | De eerste twee rijen van F-104 |
-| Beslissing | Een oordeel met het tijdstip en de laatste meegewogen stap | Open bij stap 1, op tijd betaald bij stap 2 |
+|---|---|---|
+| **Namespace** | Het domein waarin namen een vaste betekenis hebben | `paacty/trust` |
+| **Avatar** | Een actor onder pseudoniem. In Trust heeft deze een eigen tekensleutel | Rode Vos, `banken/voorbeeldbank` |
+| **World** | De spelregels, vastgelegd in een regelbestand met een SHA-256-hash | Trust, `studio-noord/facturen/v2` |
+| **Agreement** | Een afspraak tussen avatars onder één versie van de regels | factuur F-104, een vriendenlening |
+| **History** | De geordende stappen bij een afspraak. H(k) omvat de eerste k rijen | open, daarna betaald |
+| **Transition** | Eén genummerde stap in een afspraak | `requested`, `paid`, `supplement` |
+| **Evidence** | Bewijs buiten het register, waarnaar een hash verwijst | een bankbericht, een ontvangstverklaring |
+| **Register** | Bepaalt per afspraak de volgorde en de registratietijd | `beheer/archief` |
+| **Decision** | Een oordeel bij een bepaalde stand van het register | "om 10.00 uur: open" |
 
 ### Drie soorten tijd
 
-1. **Gebeurtenistijd** geeft aan wanneer iets volgens het bewijs gebeurde. Dat kan een enkele seconde zijn of een interval.
-2. **Registratietijd** geeft aan wanneer de verklaring in het register kwam.
-3. **Beslismoment** geeft aan wanneer iemand op basis van de beschikbare rijen een oordeel vormde.
+- **Gebeurtenistijd** beschrijft wanneer iets volgens de bron gebeurde. Dat is een interval van L tot U, omdat bewijs niet altijd op de seconde is.
+- **Registratietijd** beschrijft wanneer het register de verklaring opnam.
+- **Beslistijd** geeft het moment aan waarop iemand oordeelde. Het volgnummer k vermeldt welke rijen meetelden.
 
-De deadline is een voorwaarde van de afspraak. Voor F-104 telt de laatste toegestane seconde mee. Ligt het hele mogelijke boekingsinterval uiterlijk op de deadline, dan is de betaling op tijd. Ligt het er helemaal na, dan is ze te laat. Bij een interval dat de grens overspant of een onbekende boekingstijd blijft de tijdigheid onzeker.
+### Vier uitgangspunten
 
-### Vier regels voor het register in PAACT 1.0
+1. Het register voegt alleen toe. Per afspraak lopen de volgnummers vanaf 1, zonder gaten.
+2. De World bepaalt welke bronnen zijn toegestaan. De afspraak legt vast wiens verklaring meetelt.
+3. Een bewaard oordeel moet uit dezelfde geschiedenis, het bewijs en de afgesproken regels opnieuw af te leiden zijn.
+4. Zolang de afspraak later bewijs toelaat, verandert een latere registratie van hetzelfde bewijs de tijdigheid van die betaling niet.
 
-1. Het register voegt alleen rijen toe. Eerdere rijen blijven ongewijzigd.
-2. Per afspraak beginnen de volgnummers bij 1 en lopen ze zonder gaten op.
-3. Dezelfde combinatie van bron en betaalreferentie mag maar één keer als `paid` voorkomen, ook over afspraken heen. Sterker bewijs voor die betaling krijgt een eigen `supplement`.
-4. Elke rij bevat de SHA-256-hash van de exacte bytes van het afgesproken regelbestand.
+De kern beschrijft **hoe** afspraken worden vastgelegd. Een World beschrijft **wat** een afspraak in die wereld betekent. Daardoor draagt hetzelfde protocol een factuur, een vriendenlening en een spel van vertrouwen.
 
-### Waar staat de geschiedenis?
+### Waar de geschiedenis staat
 
-De World wijst een beheerder aan. PAACT gebruikt een gewoon register en geen blockchain. Het oorspronkelijke bewijs en de regelbestanden worden apart bewaard. Een hash maakt het mogelijk de bewaarde bytes te vergelijken. De herkomst van het bewijs en de instemming van de partijen vragen elk een eigen controle.
+- **Het register** legt de volgorde vast. In Trust krijgen ook verschillende voorstellen voor dezelfde kredietlijn samen één volgorde.
+- **De avatars** kunnen in de lokale proef na elke stap een ondertekende stand van het register bewaren. De beheerder maakt die aan en deelt hem afzonderlijk.
+- **Het oorspronkelijke betaalbewijs** blijft in PAACT 1.0 buiten het register. De rij bevat onder meer een verwijzing en een hash. Zonder het oorspronkelijke bewijs is volledige hercontrole niet mogelijk. Gegevens in de rij kunnen nog steeds herleidbaar zijn.
 
-Bij de beslissing bewaart de lezer het tijdstip en het laatst geziene volgnummer `k`. Met de eerste `k` rijen kan een volgende lezer de beslissing reconstrueren zolang het bewijs nog beschikbaar is. Nieuwe informatie mag het oordeel veranderen. De eerdere beslissing blijft verklaarbaar.
+PAACT gebruikt geen blockchain. Het register is gewone opslag die alleen toevoegt, met een beheerder die de World aanwijst.
 
 ## Paacty als economie van vertrouwen
 
-> Je begint met niets. Behalve het vertrouwen van een ander.
+**Kies wie je bent. Bepaal wie je vertrouwt.**
 
-Dit is het uitgangspunt van **Trust**, een van zeven voorgestelde spelwerelden. Elke World heeft eigen regels. De tabel beschrijft het onderzoeksplan.
+In de voorgestelde spelwerelden kiezen spelers een avatar met een eigen sleutel. Ze kunnen een afspraak samen ondertekenen onder een pseudoniem. Een pseudoniem met een herkenbare geschiedenis kan alsnog naar iemand leiden. Het huidige leenspel op de website speel je alleen.
 
-| World | Wat onderzoeken we? |
-| --- | --- |
-| Village | Wat gebeurt er als iedereen met evenveel spelpunten begint? |
-| Trust | Welke afspraken ontstaan als spelers elkaar persoonlijk uitstel geven? |
-| Circle | Wat verandert er als iemand per afspraak uitdrukkelijk instaat voor een ander? |
-| Time | Hoe ruilen spelers diensten als ze in uren rekenen? |
-| Bank | Hoe gaan spelers om met een fictieve spelbank, een limiet en rente in spelpunten? |
-| Commons | Hoe nemen deelnemers samen beslissingen over een gezamenlijke kas? |
-| Agents | Hoe verandert het spel wanneer herkenbare AI-actoren deelnemen? |
+### Zeven voorgestelde Worlds
 
-### Waarom Trust een register nodig heeft
+| World | Beginpositie | Principe | Onderzoeksvraag |
+|---|---:|---|---|
+| **Village** | 100 punten | Gelijk startkapitaal | Ontstaat ongelijkheid vanzelf? |
+| **Trust** | 0 punten | Persoonlijk wederzijds krediet | Aan wie durf je iets te lenen? |
+| **Circle** | 0 punten | Een vriend staat per afspraak uitdrukkelijk in voor een ander | Hoe verspreidt vertrouwen zich? |
+| **Time** | 0 uur | Uren als rekeneenheid | Wat gebeurt er zonder geldprijzen? |
+| **Bank** | 0 punten | Centrale spelbank met rente | Hoe gaan spelers om met schuld? |
+| **Commons** | Gezamenlijke pot | Gemeenschappelijk beheer | Hoe deel je bezit en opbrengst? |
+| **Agents** | Variabel | Zichtbaar gelabelde AI-actoren | Hoe handelen mensen met agents? |
 
-Groene Uil staat Rode Vos toe voor maximaal tien spelpunten op de pof te kopen. Beiden tekenen voor een kaart én een kompas van elk zeven punten. Welke aankoop past nog binnen de limiet?
+### World Trust
 
-| Volgorde bij Uil | Voorstel | Beslissing | Nog beschikbaar |
-| --- | --- | --- | ---: |
-| 1 | Kaart · 7 punten | Aanvaard | 3 |
-| 2 | Kompas · 7 punten | Boven de limiet | 3 |
-| 3 | Touw · 3 punten | Aanvaard | 0 |
+Iedereen begint op nul, en iedere vertrouwenslimiet ook. Stel dat Groene Uil de limiet voor Rode Vos op 50 punten zet. Rode Vos koopt voor 20 punten bij Groene Uil. Rode Vos staat dan op −20, Groene Uil op +20, en er is nog 30 punten vertrouwen over. Samen blijft het nul.
 
-Alle drie de voorstellen hebben geldige handtekeningen van Uil en Vos. Het register controleert de beschikbare ruimte en legt de beslissing in dezelfde bewerking vast. Voorstellen die dezelfde limiet gebruiken, krijgen daarom ook een volgorde **over de afspraken heen**. Komt het kompas als eerste, dan past de kaart niet meer.
+Krediet is in Trust **persoonlijk en niet overdraagbaar**. Een tegoed bij Rode Vos is een vordering op Rode Vos, en niemand anders hoeft het te accepteren. Twee eigen avatars kunnen elkaar een groot tegoed geven. Daarmee krijgen ze geen bestedingsruimte bij een derde. Het idee van persoonlijke kredietlimieten komt uit het [oorspronkelijke Ripple-ontwerp van Ryan Fugger (2004)](https://ripple.ryanfugger.com/decentralizedcurrency.pdf).
 
-Het tegoed van Uil is een persoonlijke vordering op Vos. Uil kan het nergens anders uitgeven. Wie twee eigen avatars elkaar duizenden punten laat toekennen, krijgt daarmee geen koopkracht bij een derde.
+### Waarom een register nodig is
 
-## Uitgangspunten voor het spel
+Uil geeft Vos in de technische proef een limiet van tien punten. Beiden tekenen voor een kaart van zeven en een kompas van zeven. Het register aanvaardt de kaart en weigert het kompas. Voor een touw van drie punten is precies genoeg ruimte. Twee geldige handtekeningen zeggen op zichzelf niets over de ruimte die op dat moment nog vrij was.
 
-- Spelers kiezen een pseudoniem. Een herkenbare geschiedenis kan alsnog naar iemand leiden. Afspraken blijven in beginsel bij de betrokken partijen en de aangewezen beheerder.
-- Deelname aan de voorgestelde proef is gratis. Alle artikelen en punten bestaan alleen in het spel. Er is geen aankoop, uitbetaling, omwisseling of prijs met geldwaarde.
-- AI-actoren krijgen altijd een zichtbaar label en een eigen World. Aan de eerste Trust-ronde doen alleen mensen mee.
+### Is het verhaal compleet?
+
+Als de rij voor het touw ontbreekt, kloppen de eerste twee rijen nog steeds. In Trust-proef 02 bewaart Vos daarom apart een **checkpoint**. Het register ondertekent voor deze kredietlijn het aantal rijen, de hash van de reeks en het tijdstip dat het zelf opgeeft.
+
+| Aangeboden geschiedenis | Onafhankelijk bewaarde stand | Wat kan de lezer vaststellen? |
+| --- | --- | --- |
+| Drie rijen | 3 | De eerste drie rijen kloppen als de hash overeenkomt. |
+| Twee rijen | 3 | Er ontbreekt minstens één rij. |
+| Twee rijen | 2 | De eerste twee kloppen. De lezer kan de derde niet ontdekken. |
+| Twee ondertekende standen voor dezelfde lijn en lengte | Verschillende hashes | Het register heeft tegenstrijdige standen afgegeven. |
+
+De beslissing bewaart het gebruikte volgnummer, het beslismoment en de ondertekende stand. Bij Noor zou een stand voor rij 1 de verklaring van het register over de openstaande factuur onderbouwen. De werkelijke ontvangsttijd bij Studio Noord en de juistheid van de registerklok zijn daarmee nog niet bewezen.
+
+Beide Trust-proeven zijn lokaal herhaald met fictieve gegevens. De pakketten zijn nog niet in deze repository gepubliceerd. De [pdf van PAACT 1.0](docs/PAACT-NL-1.0.pdf) bevat de eerdere proeven voor de tijdregel en de beslissingen.
+
+### Uitgangspunten voor het spel
+
+- Geen verplichte echte naam, e-mail of telefoonnummer.
+- Een eigen sleutel per avatar. De technische proef heeft nog geen herstelmogelijkheid.
+- Geen openbare schuldgeschiedenis als standaard. De speler kiest wat zichtbaar is.
+- Geen automatische koppeling tussen avatars van dezelfde persoon.
+- De huidige proef gebruikt fictieve gegevens en voert geen kredietbeoordeling uit.
+- Spelpunten hebben geen waarde buiten het spel en zijn niet te kopen of in te wisselen.
+- AI-agenten zijn altijd herkenbaar als agent.
 
 ## Planning
 
-| Stap | Doel | Stand |
-| --- | --- | --- |
-| 1 | Noors betaling en het voorschot aan Daan controleerbaar maken | [PAACT 1.0](docs/PAACT-NL-1.0.pdf) met proefbestanden in de pdf |
-| 2 | Een speler laten oefenen met lenen, tijd en bewijs | [Leenspel](leenspel.html) beschikbaar |
-| 3 | Ondertekenen met twee sleutelparen en één persoonlijke limiet testen | Herhaalbaar pakket lokaal getest, nog niet gepubliceerd in deze repository |
-| 4 | Twee mensen op afzonderlijke computers laten tekenen en een derde laten controleren | Nog te beproeven |
-| 5 | Een besloten Trust-ronde spelen en evalueren | Voorstel |
+| Stap | Inhoud | Status |
+|---|---|---|
+| 1 | Website met bonnen, lenen en leenspel | Online |
+| 2 | Werkdocument PAACT 1.0 met herhaalbare proeven | Gereed |
+| 3 | Twee mensen op verschillende computers ondertekenen een afspraak en testen een ontbrekende laatste rij | Volgende mijlpaal |
+| 4 | Besloten proef in World Trust met tien volwassenen gedurende veertien dagen | Gepland |
+| 5 | PAACT 1.1 met instemming, vertrouwenslimieten en ondertekende standen | Gepland |
 
-De lokale proef gebruikt vier aparte mappen op één computer voor de twee spelers, het register en de controleur. Twee parallel gestarte processen konden samen de limiet niet overschrijden. Het pakket bevat code, fictieve invoer, verwachte uitvoer en SHA-256-hashes. Deze proef staat los van de bijlagen bij PAACT 1.0.
+### Vijf voorgestelde acceptatiecriteria voor PAACT 1.1
 
-### Vier acceptatiecriteria voor de volgende stap
-
-1. Beide avatars ondertekenen exact hetzelfde voorstel met dezelfde regelversie.
-2. Het register geeft elke nieuwe beslissing op de gedeelde kredietlijn een volgnummer en registratietijd. Een herhaling telt maar één keer.
-3. Een derde kan met het voorstel, de twee vertrouwde publieke sleutels en het regelbestand beide handtekeningen en de regelhash controleren.
-4. Met de relevante geschiedenis kan die derde de beschikbare ruimte en het oordeel bij elke stap zelfstandig narekenen.
-
-**Open vraag.** Als de laatste rij ontbreekt, kan het resterende deel van de geschiedenis nog steeds kloppen. Hoe kan de lezer onafhankelijk vaststellen dat de aangeleverde reeks compleet is tot het beslismoment?
+1. Beide avatars ondertekenen exact dezelfde afspraak en dezelfde regelversie.
+2. Het register geeft elke nieuwe beslissing op dezelfde kredietlijn een volgnummer en registratietijd. Dubbele berichten tellen één keer.
+3. Een onafhankelijke toepassing kan de handtekeningen en de regelversie controleren.
+4. Een onafhankelijke toepassing kan met de relevante, controleerbare geschiedenis reconstrueren of de afspraak op dat moment was toegestaan.
+5. Een onafhankelijke controleur kan met een apart bewaard, door het register ondertekend checkpoint of gelijkwaardig ontvangstbewijs toetsen of de aangeboden geschiedenis tot en met de bevestigde positie compleet en ongewijzigd is.
 
 ### Spelregels voor de besloten proef
 
-Het voorstel is een ronde van veertien dagen met tien volwassen spelers. Iedereen begint met nul schuld en nul kredietruimte. Iedere speler wordt uitgenodigd om voor drie anderen een persoonlijke limiet te kiezen. Nul blijft een geldige keuze. Een kleine catalogus met een kaart, kompas, touw en lamp geeft spelers iets om te ruilen.
+Iedereen start op nul en kiest een pseudoniem. Iedere vertrouwenslimiet begint op nul. Iedere deelnemer kan voor drie anderen een limiet kiezen. Nul is een geldige keuze. Een kleine catalogus biedt fictieve artikelen om te ruilen. Er is geen rente en er zijn geen overdraagbare vorderingen. Betwiste afspraken worden geblokkeerd en beoordeeld door een vooraf aangewezen spelleider, die zelf niet meespeelt in dezelfde World. Deelnemers krijgen vooraf duidelijke informatie over het gebruik van hun gegevens. Aanvullend gedragsonderzoek is een afzonderlijke, vrijwillige keuze. Deelname is gratis, er zijn geen prijzen met geldwaarde, en de groep bestaat uit volwassenen.
 
-Een onafhankelijke spelleider zonder eigen avatar in deze World behandelt geschillen. Betwiste ruimte blijft bezet tot de beslissing is vastgelegd. Deelnemers krijgen vooraf uitleg over spelgegevens, bewaartermijnen en stoppen. Deelname aan aanvullend gedragsonderzoek is een afzonderlijke, vrijwillige keuze.
+Een eventuele betaaldienst in euro’s valt buiten deze spelproef en de huidige planning.
 
 ---
 
@@ -232,4 +249,4 @@ De winkelscène komt uit figuur 1 van de door Wiard aangeleverde pdf. De PNG en 
 
 ## Licentie
 
-De keuze van een licentie voor de eigen code en het werkdocument staat nog open. De lettertypen hebben hun eigen licenties, zoals vermeld onder Materiaal.
+© Wiard Vasen. De keuze van een licentie voor de eigen code en het werkdocument staat nog open. De lettertypen hebben hun eigen licenties, zoals vermeld onder Materiaal.
