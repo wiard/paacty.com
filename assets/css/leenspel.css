@@ -1,0 +1,102 @@
+#spel {max-width:1080px;padding-bottom:3rem}
+button {border:0;background:none;color:inherit;font:inherit}
+.gamebar,.limit,.again,.receipt dl div {display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.gamebar {margin:1rem auto 1.1rem}
+.gamebar h1 {font-size:clamp(1.7rem,3vw,2.4rem)}
+.gamebar h1 span {color:var(--green)}
+#reset,.back {font-weight:900;color:var(--green);padding:.6rem 0;text-decoration:underline;text-underline-offset:.25rem}
+#round {border-radius:1.9rem;background:white;box-shadow:0 6px 0 #f1e4ce,0 16px 40px #7343110d;scroll-margin-top:0}
+.sky {position:relative;min-height:min(22vw,265px);display:flex;align-items:center;background:linear-gradient(180deg,#c0e8f4,#edf9f7);border-radius:1.9rem 1.9rem 0 0;overflow:hidden}
+.street {position:absolute;width:55%;bottom:0;right:0}
+.street svg {width:100%}
+.street::before {content:"";position:absolute;inset:0 auto 0 -1px;width:11%;background:linear-gradient(90deg,#edf9f7,transparent);mask-image:linear-gradient(0deg,#000 30%,transparent 60%)}
+.scene-text {position:relative;z-index:1;width:48%;padding:clamp(1.5rem,3vw,2.5rem) 0 clamp(1.5rem,3vw,2.5rem) clamp(1.5rem,3vw,2.5rem)}
+.round-label {color:var(--green);font-size:.84rem;text-transform:uppercase;letter-spacing:.1em;font-weight:1000}
+#title {font-size:clamp(2rem,4vw,3.55rem);line-height:1.05;outline:0;margin:.5rem 0 .85rem;text-wrap:pretty}
+#story {font-size:clamp(1rem,1.55vw,1.18rem);line-height:1.4;max-width:37ch}
+.stats {display:grid;grid-template-columns:repeat(3,1fr);background:var(--green);color:white;padding:1rem 0;text-align:center}
+.stats div {display:flex;flex-direction:column;justify-content:space-between;gap:.22rem;padding-inline:.35rem}
+.stats div+div {border-left:1px solid #ffffff50}
+.stats dt {font-size:.95rem;font-weight:700;line-height:1.2}
+.stats dd {font:600 clamp(1.2rem,2.5vw,1.8rem)/1.1 var(--display)}
+#play {padding:clamp(1.25rem,3vw,2.3rem)}
+#play h3 {font-size:clamp(1.4rem,2.5vw,1.85rem)}
+.limit p,.sub,.proof p {margin-top:.34rem}
+.limit [role=group],.answers {display:flex;flex-wrap:wrap;gap:.5rem}
+.limit button,.answers button,.replay {min-height:44px;background:var(--cream);padding:.55rem 1rem;border-radius:3rem;border:2px solid #dacfb9;font-weight:900}
+.limit button[aria-pressed=true],.answers button:hover,.replay {background:var(--ink);border-color:var(--ink);color:white}
+.limit button:hover,.answers button:hover {border-color:var(--ink)}
+.choices,.goals {display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.choices {margin-top:1.4rem}
+.choice {min-width:0;display:flex;position:relative;flex-direction:column;align-items:flex-start;gap:.55rem;text-align:left;background:#e6f4ea;padding:1.35rem;border-radius:1.25rem;border:2px solid transparent;box-shadow:0 4px 0 #bddbc9;line-height:1.4}
+.choice:first-child {background:#e8f2ff;box-shadow:0 4px 0 #bed5ed}
+.choice:nth-child(2) {background:#fff1d9;box-shadow:0 4px 0 #efd3aa}
+.choice:disabled {background:#f5f4f0;color:#57564e;box-shadow:0 4px 0 #dfdfd9;cursor:not-allowed}
+.choice:disabled .prop {filter:grayscale(100%)}
+.choice .prop {align-self:flex-start;width:3.4rem;height:3.4rem;aspect-ratio:1;margin:0;background-color:white;box-shadow:none}
+.choice-name {font:600 clamp(1.2rem,2.2vw,1.56rem)/1.15 var(--display)}
+.choice strong {margin-top:auto;padding-top:.45rem;color:var(--green)}
+.choice:disabled strong {color:#853c22}
+.choice:not(:disabled):hover {border-color:var(--green)}
+.choice:not(:disabled):active {transform:translateY(3px);box-shadow:none}
+.hint {text-align:center;line-height:1.4;font-size:.95rem;color:#524935;margin-top:1.6rem}
+.choices+.back {margin-top:1.2rem}
+.proof {display:grid;grid-template-columns:minmax(0, .88fr) 1.12fr;gap:2.5rem;align-items:center}
+.receipt {padding:1.5rem;background:var(--cream);border-radius:.9rem;transform:rotate(-1.5deg);box-shadow:0 4px 0 #e7dbc8}
+.receipt p {font-size:1.12rem;font-weight:900;color:var(--green)}
+.receipt dl {margin-top:.9rem;padding-top:.7rem;border-top:2px dashed #d6c6ab}
+.receipt dd {font-weight:900}
+.answers,.again,.math {margin-top:1.35rem}
+.goals {list-style:none;padding:0 0 1.45rem;border-bottom:1px solid var(--rule);margin:0 0 1.6rem;text-align:center}
+.goals li {font-weight:900}
+.goals li span[aria-hidden] {display:block;color:#ffb118;text-shadow:0 2px 0 #9e6610;font-size:2.6rem;line-height:1.2}
+summary {cursor:pointer;font-weight:900;color:var(--green);padding-block:.6rem}
+.extra {margin-top:.4rem}
+#spelregels {margin-top:1.6rem;padding:.3rem 0;border-bottom:1px solid var(--rule)}
+#spelregels summary span {font-weight:600;margin-left:.45rem}
+#spelregels p {max-width:74ch;margin:.4rem 0 1rem}
+[data-step="2"] .bike {transform:translateX(42px)}
+[data-step="3"] .bike,[data-step="4"] .bike {transform:translateX(109px)}
+[data-step="3"] .parcel,[data-step="4"] .parcel {transform:translate(400px,165px) scale(.9)}
+@media(prefers-reduced-motion:no-preference) {
+  .bike,.parcel {transition:transform .65s ease}
+  .goals li span[aria-hidden] {animation:stamp .4s both}
+  .goals li:nth-child(2) span {animation-delay:.12s}
+  .goals li:nth-child(3) span {animation-delay:.24s}
+  @keyframes stamp {from {transform:scale(.3) rotate(-20deg);opacity:0} to {transform:scale(1);opacity:1}}
+}
+@media(max-width:800px) {
+  .choice {padding:.95rem}
+  .choices {gap:.75rem}
+  .proof {gap:1.4rem}
+  .limit button {padding:.45rem .8rem}
+  .stats dt {font-size:.85rem}
+}
+@media(max-width:700px) {
+  .gamebar {margin:0 0 .45rem}
+  .sky {display:block;background:linear-gradient(#c0e8f4 45%,#edf9f7)}
+  .scene-text {width:auto;padding:1.25rem 1.2rem 0}
+  .street {position:relative;width:100%;margin:0 auto}
+  .street::before {display:none}
+  #story {max-width:none;font-size:1rem}
+  #title {font-size:clamp(1.9rem,8vw,2.9rem);margin:.35rem 0 .5rem}
+  .stats {padding:.85rem 0}
+  .stats dt {font-size:.79rem}
+  .stats dd {font-size:1.14rem}
+  .limit,.again {align-items:stretch;flex-direction:column;gap:.8rem}
+  .limit [role=group],.answers {display:grid;grid-template-columns:repeat(4,1fr);gap:.3rem}
+  .answers {grid-template-columns:repeat(3,1fr)}
+  .limit button,.answers button {padding:.3rem .1rem;font-size:.91rem}
+  .choices,.proof,.goals {grid-template-columns:1fr}
+  .choices {margin-top:1.05rem;gap:1rem}
+  .choice {gap:.25rem}
+  .choice .prop {position:absolute;right:.7rem;top:.5rem;height:2.4rem;width:2.4rem}
+  .choice-name {padding:.23rem 0 .5rem}
+  .choice .prop+.choice-name {padding-right:2.3rem}
+  .choice strong {padding-top:.14rem}
+  .receipt {padding:1rem}
+  .goals {gap:.45rem;padding-bottom:1rem}
+  .goals li {display:flex;align-items:center;gap:.6rem;text-align:left}
+  .goals li span[aria-hidden] {font-size:1.75rem}
+  #spelregels summary span {display:none}
+}

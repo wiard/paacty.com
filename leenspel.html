@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Het leenspel · Paacty</title>
+  <meta name="description" content="Red de rit met een lekke band en € 25 op zak. Kies je leenplafond, bezorg je pakket en ontcijfer het bewijs.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/leenspel.css">
+  <script defer src="assets/js/leenspel.js"></script>
+</head>
+<body>
+  <a class="skip" href="#spel">Naar het spel</a>
+  <header class="mast wrap">
+    <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+    <a class="phase" href="#spelregels">Spel met fictief geld</a>
+    <nav aria-label="Hoofdnavigatie">
+      <a href="index.html">Home</a>
+      <a href="lenen.html" aria-current="location">Lenen</a>
+      <a class="nav-cta" href="protocol.html">Protocol</a>
+    </nav>
+  </header>
+  <main class="wrap" id="spel">
+    <div class="gamebar">
+      <h1>Het leenspel<span>.</span></h1>
+      <button id="reset" type="button" hidden>↺ Opnieuw</button>
+    </div>
+    <noscript>Voor het spel heb je JavaScript nodig. <a href="lenen.html#proberen">Probeer de afspraak van Noor en Daan zonder JavaScript.</a></noscript>
+    <article id="round" hidden>
+      <div class="sky">
+        <div class="scene-text">
+          <p class="round-label" id="step"></p>
+          <h2 tabindex="-1" id="title"></h2>
+          <p id="story"></p>
+        </div>
+        <div class="street" aria-hidden="true">
+          <svg viewBox="0 0 612 265" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <defs>
+              <pattern id="windows" width="32" height="42" patternUnits="userSpaceOnUse">
+                <rect x="6" y="6" width="19" height="28" fill="#fffae8" rx="2"/>
+                <path d="M10 10h11v8H10zm0 11h11v10H10z" fill="#49647b"/>
+              </pattern>
+              <g id="tree">
+                <rect x="-4" y="-75" width="8" height="75" fill="#7c5842"/>
+                <path d="M0 -131C-22 -131 -42 -67 -28 -46Q0 -20 28 -46C42 -67 22 -131 0 -131" fill="#519c79"/>
+                <path d="M0 -23V-90m0 36-16-16m16 6 13-16" stroke="#286b59" stroke-width="5" stroke-linecap="round" fill="none"/>
+              </g>
+              <g id="wheel">
+                <circle r="50" fill="#d2efee" fill-opacity=".72" stroke="#132942" stroke-width="10"/>
+                <circle r="43" fill="none" stroke="#fff9ee" stroke-width="4"/>
+                <path d="M-41 0H41M0 -41V41M-29 -29 29 29M-29 29 29 -29" stroke="#7894a4" stroke-width="2"/>
+                <circle r="7" fill="#15283c"/>
+              </g>
+            </defs>
+            <circle cx="378" cy="69" r="48" fill="#ffcb5c"/>
+            <path fill="white" opacity=".91" d="M24 64a20 20 0 0 1 21-20 31 31 0 0 1 59 0 22 22 0 0 1 32 20zm238-19a14 14 0 0 1 16-14 22 22 0 0 1 42 3 12 12 0 0 1 14 11z"/>
+            <path d="m171 58q10-2 14 7 3-10 14-13m34 24q9-2 12 5 4-8 12-10" fill="none" stroke="#38617a" stroke-width="3" stroke-linecap="round"/>
+            <path d="M0 193Q75 118 184 167T382 139Q448 111 612 146V249H0" fill="#a4d5b1"/>
+            <g stroke="#994e35" stroke-width="3" stroke-linejoin="round">
+              <path d="M424 205V86h8V68h15V51h20v17h14v18h9v119" fill="#ea895b"/>
+              <path d="M490 205V105l41-42 41 42v100" fill="#f3b551" stroke="#c98839"/>
+              <path d="M568 205V49l32-22 33 22v156" fill="#de7654"/>
+            </g>
+            <path d="M433 86h46v119h-46zm68 23h61v96h-61zm74-60h37v156h-37z" fill="url(#windows)"/>
+            <path d="M0 194Q124 168 254 192t358-7v80H0" fill="#78b785"/>
+            <use href="#tree" x="397" y="202"/>
+            <use href="#tree" transform="translate(567 203) scale(.67)"/>
+            <path d="M0 217H612V265H0" fill="#efcf9e"/>
+            <path d="M0 219H612" stroke="#fff6d8" stroke-width="7"/>
+            <path d="M0 250H612" stroke="#fffae9" stroke-width="4" stroke-dasharray="29 22"/>
+            <ellipse cx="227" cy="236" rx="164" ry="9" fill="#805336" opacity=".2"/>
+            <g class="bike" stroke-linejoin="round" stroke-linecap="round">
+              <use href="#wheel" x="154" y="182"/><use href="#wheel" x="305" y="182"/>
+              <g fill="none">
+                <path d="M154 182l53-76m10 76-63 0M207 106l-5-23m103 99-26-96q-8-20 8-20h17" stroke="#172c43" stroke-width="8"/>
+                <path d="M154 182l53-76 16 76zm69 0 62-77-78 1m98 76-20-77" stroke="#de5828" stroke-width="10"/>
+                <path d="M208 109l14 65 59-66" stroke="#ff9f48" stroke-width="4"/>
+                <path d="M116 117h73m-35 65-32-65" stroke="#203851" stroke-width="5"/>
+                <path d="M190 82h27M296 66h11" stroke="#16283c" stroke-width="12"/>
+                <path d="M221 182l10 17h11" stroke="#172c43" stroke-width="6"/>
+              </g>
+              <circle cx="221" cy="182" r="12" stroke="#17304c" stroke-width="5" fill="#ffcc55"/>
+              <g class="parcel" transform="translate(109 64)">
+                <rect width="72" height="50" rx="5" fill="#efab47" stroke="#a86227" stroke-width="3"/>
+                <path d="M1 12h70M33 1v47" stroke="#fcdf97" stroke-width="9"/>
+                <rect x="44" y="22" width="21" height="15" rx="1" fill="#fffcf2"/>
+                <path d="M49 27h11m-11 5h6" stroke="#926535" stroke-width="2"/>
+              </g>
+            </g>
+            <g transform="translate(485 126)">
+              <path d="M0 89V0" stroke="#25344a" stroke-width="6" stroke-linecap="round"/>
+              <path d="M2 1H64L49 20l15 19H2z" fill="#006454"/>
+              <path d="m14 19 7 7 14-15" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <dl class="stats" id="stats"></dl>
+      <div id="play"></div>
+    </article>
+    <details id="spelregels">
+      <summary>Hoe speel je? <span>Spelregels en privacy</span></summary>
+      <p>Je bent fietskoerier. Bezorg je pakket uiterlijk om 16:45. Bij aankomst krijg je € 20 aan speelgeld, ook als je later komt. Als je hebt geleend, betaal je dan meteen alles terug.</p>
+      <p>Er zijn drie sterren te verdienen. Eén voor op tijd bezorgen én je eventuele afspraak nakomen, één voor minstens € 5 overhouden en één voor het juiste oordeel over de bon. Precies op de afgesproken tijd telt mee.</p>
+      <p>Het leenplafond is het bedrag dat je in dit spel maximaal wilt lenen. Bij de speelbank telt de bijschrijving. Bij de afspraak op papier bevestigt de vriend de ontvangst. De tijd op het bewijs kan afwijken van de tijd waarop je het krijgt.</p>
+      <p>Alle bedragen, tijden en afspraken zijn fictief. Paacty leent zelf niets. Het spel vraagt geen naam of bankgegevens, verstuurt geen spelkeuzes en bewaart je voortgang alleen in dit tabblad. Met ‘Opnieuw’ wis je de ronde.</p>
+    </details>
+    <a class="more" href="lenen.html">← Terug naar Noor en Daan</a>
+  </main>
+</body>
+</html>
