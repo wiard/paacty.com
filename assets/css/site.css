@@ -238,3 +238,74 @@ nav .nav-cta[aria-current] {background:var(--green)}
 
 .loan .game-link {display:flex;width:fit-content;margin:1.55rem auto 0;padding:.8rem 1.3rem}
 .loan .game-link span {font-size:1.3rem;line-height:1}
+
+/* Vijf vaste bestemmingen, ook op kleine schermen. */
+.mast nav {flex-wrap:wrap}
+.mast nav a {white-space:nowrap}
+@media (max-width:700px) {
+  .mast {flex-wrap:wrap;justify-content:space-between;gap:.45rem;padding:1rem 0 .4rem}
+  .mast .phase {display:flex;font-size:.74rem;padding:.3rem .6rem}
+  .mast nav {width:100%;justify-content:space-between;gap:0 .35rem;font-size:clamp(.79rem,3.8vw,1rem)}
+  .mast nav a {min-height:44px;display:flex;align-items:center}
+  .mast .nav-cta {padding:.6rem .72rem}
+}
+@media (max-width:380px) {
+  .mast nav .nav-cta,.mast nav .nav-cta[aria-current] {background:none;color:var(--ink);padding:.8rem 0}
+  .mast .nav-cta[aria-current] {text-decoration:underline .18em var(--gold);text-underline-offset:.35em}
+}
+@media (min-width:701px) and (max-width:950px) {
+  .mast nav {font-size:.94rem;gap:1rem}
+  .mast .nav-cta {padding:.75rem 1rem}
+}
+
+/* Samen */
+.friends:has(+.together) {margin-bottom:1.5rem}
+.together {background:var(--peach)}
+.together img {border-radius:1rem;object-fit:cover}
+.samen .intro .more {margin:1rem auto 0}
+.samen .intro h1 {font-size:clamp(1.7rem,8vw,4.7rem)}
+.garden,.worlds {text-align:center}
+.garden img {display:block;width:100%;height:auto;aspect-ratio:2.38;object-fit:cover;object-position:50% 43%;border:5px solid white;border-radius:clamp(1.3rem,3vw,2.25rem);box-shadow:0 12px 30px -12px #7f441038;margin-bottom:clamp(2rem,4vw,3rem)}
+.samen h2 {font-size:clamp(1.9rem,4vw,2.85rem)}
+.samen h3 {font-size:clamp(1.5rem,3vw,2rem)}
+.samen main p:not(.kicker,.intro p),.garden dd {font-size:clamp(1.05rem,1.55vw,1.17rem);line-height:1.52;margin-top:.85rem}
+.garden>p,.worlds>p {max-width:62ch;margin-inline:auto;text-wrap:balance}
+.garden dl {display:grid;grid-template-columns:repeat(3,1fr);margin:2rem auto;max-width:1020px}
+.garden dl div {padding:.25rem 1.5rem}
+.garden dl div+div {border-left:2px dashed #d5c3a9}
+.garden dt {font:600 1.6rem/1.1 var(--display);color:var(--green)}
+.garden dd {margin-top:.4rem}
+.worlds,.trial,.next {max-width:1020px;margin-block:clamp(3rem,6vw,5rem)}
+.pair,.trial {display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;text-align:left}
+.pair {margin-top:2rem}
+.pair article,.trial {padding:clamp(1.35rem,3vw,2.5rem);border-radius:1.7rem}
+.pair article:first-child {background:#e0f1e8}
+.pair article:first-child .kicker {color:var(--green)}
+.pair article+article {background:var(--peach)}
+.trial {background:#fff;box-shadow:0 6px 0 #f1e4ce,0 16px 40px #7343110d;align-items:center;grid-template-columns:1.2fr 1fr;gap:2rem}
+.print {border-left:2px dashed var(--rule);padding-left:clamp(1.5rem,3vw,2.5rem)}
+.print .button {background:var(--green);text-align:center}
+.print .button:hover {background:var(--ink)}
+.next {max-width:810px}
+@media(max-width:760px) {
+  .pair,.trial,.garden dl {grid-template-columns:1fr}
+  .garden img {aspect-ratio:1.65}
+  .garden dl div {padding:1rem .25rem}
+  .garden dl div+div,.print {border:0;border-top:2px dashed var(--rule)}
+  .garden dl {margin-block:.75rem}
+  .print {padding:1.5rem 0 0}
+  .together img {width:100%;height:auto;aspect-ratio:2}
+  .print .button {border-radius:1.2rem;padding:.9rem 1rem}
+}
+
+/* Protocol */
+.paper .subtitle {font:550 clamp(1.35rem,3vw,1.85rem)/1.2 var(--display);color:var(--green);margin-top:-.75rem}
+.moments {list-style:none;padding:0;margin-top:1.5rem}
+.moments li {display:grid;grid-template-columns:8rem 1fr;gap:.4rem;padding:1rem 0;border-block-start:1px solid var(--rule);font-size:1.1rem}
+.moments time {color:var(--green);font:600 1.55rem/1.25 var(--display)}
+.moments strong {display:block}
+@media(max-width:520px) {
+  .moments li {grid-template-columns:1fr}
+  .paper table {overflow-wrap:anywhere}
+  .paper :is(th,td):nth-child(2) {white-space:nowrap;hyphens:none}
+}

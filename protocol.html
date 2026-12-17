@@ -14,15 +14,15 @@
   <meta property="og:locale" content="nl_NL">
   <meta property="og:site_name" content="Paacty">
   <meta property="og:url" content="https://paacty.com/protocol.html">
-  <meta property="og:title" content="Paacty — Op tijd betaald. Het bewijs kwam later.">
-  <meta property="og:description" content="Paacty legt vast wanneer het geld binnen was en wanneer de winkel dat wist.">
+  <meta property="og:title" content="Het PAACT-protocol · Paacty">
+  <meta property="og:description" content="Wie sprak wat af? Welk bewijs telt mee? En wat wist je toen je een beslissing nam?">
   <meta property="og:image" content="https://paacty.com/assets/img/paacty-hero.png">
   <meta property="og:image:width" content="1536">
   <meta property="og:image:height" content="1024">
   <meta property="og:image:alt" content="Noor betaalt bij Studio Noord. De bank bevestigt de betaling negen seconden later.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Paacty — Op tijd betaald. Het bewijs kwam later.">
-  <meta name="twitter:description" content="Paacty legt vast wanneer het geld binnen was en wanneer de winkel dat wist.">
+  <meta name="twitter:title" content="Het PAACT-protocol · Paacty">
+  <meta name="twitter:description" content="Wie sprak wat af? Welk bewijs telt mee? En wat wist je toen je een beslissing nam?">
   <meta name="twitter:image" content="https://paacty.com/assets/img/paacty-hero.png">
   <meta name="twitter:image:alt" content="Noor, de winkelier en het bericht van de bank.">
 </head>
@@ -34,21 +34,42 @@
     <nav aria-label="Hoofdnavigatie">
       <a href="index.html">Home</a>
       <a href="lenen.html">Lenen</a>
+      <a href="leenspel.html">Het leenspel</a>
+      <a href="samen.html">Samen</a>
       <a class="nav-cta" href="protocol.html" aria-current="page">Protocol</a>
     </nav>
   </header>
   <main id="inhoud" class="paper wrap">
     <a class="more" href="index.html"><span aria-hidden="true">←</span> Terug naar Noor</a>
     <h1>Het PAACT-protocol</h1>
-    <p class="lead">Wanneer stond het geld op de rekening? En wanneer stond de bevestiging in het register? Bij Noor liggen die momenten negen seconden uit elkaar. Als we zeggen dat de winkel het wist, bedoelen we dat de bevestiging in het register stond.</p>
+    <p class="subtitle" lang="en">An open protocol for agreements, evidence and time.</p>
+    <p class="lead">Wie sprak wat af? Welk bewijs telt mee? En wat wist je toen je een beslissing nam? PAACT beschrijft hoe je die vragen achteraf kunt beantwoorden.</p>
+    <p>PAACT staat voor <em lang="en">Protocol for Actors, Agreements, Context and Time</em>. <a href="samen.html">Paacty</a> is de plek waar je met die afspraken oefent.</p>
     <section>
-      <h2>Protocol for Actors, Agreements, Context and Time</h2>
+      <h2>Drie soorten tijd</h2>
+      <p>De winkel wacht op het bewijs van Noors betaling. Stel dat de winkelier om tien uur de factuur bekijkt.</p>
+      <ol class="moments">
+        <li><time>09:59:58</time><div><strong>Gebeurtenistijd</strong> De bank schrijft het geld bij. Soms bevestigt een bank alleen een dag. Dan kennen we een tijdvak.</div></li>
+        <li><time>10:00:00</time><div><strong>Beslistijd</strong> De winkelier ziet alleen de openstaande factuur. Of Noor op tijd was, is dan nog onbekend.</div></li>
+        <li><time>10:00:07</time><div><strong>Registratietijd</strong> Het register neemt de bevestiging op. Nu kan de winkelier zien dat Noor op tijd was.</div></li>
+      </ol>
+      <p>Alle tijden hierboven zijn in UTC. <a href="index.html#bonnen">Probeer het met twee verschillende bonnen.</a></p>
+    </section>
+    <section>
+      <h2>Negen begrippen</h2>
       <dl class="terms">
-        <div><dt>Actors</dt><dd>De partijen die verklaringen afgeven.</dd></div>
-        <div><dt>Agreements</dt><dd>De afspraken die bepalen welke verklaringen tellen.</dd></div>
-        <div><dt>Context</dt><dd>De namen en regels waarbinnen dat gebeurt.</dd></div>
-        <div><dt>Time</dt><dd>Het verschil tussen wanneer iets gebeurde en wanneer het werd vastgelegd.</dd></div>
+        <div><dt lang="en">Namespace</dt><dd>Een groep namen die bij elkaar horen, zoals de namen van de spelers in een tuin.</dd></div>
+        <div><dt lang="en">Avatar</dt><dd>Een deelnemer onder een zelfgekozen naam, bijvoorbeeld Rode Vos. In de digitale proef kan Vos met een eigen sleutel ondertekenen.</dd></div>
+        <div><dt lang="en">World</dt><dd>De regels die bepalen wat een afspraak betekent en wie iets mag bevestigen. Trust en Gift hebben verschillende regels.</dd></div>
+        <div><dt lang="en">Agreement</dt><dd>De afspraak zelf, met de versie van de regels die de deelnemers kozen.</dd></div>
+        <div><dt lang="en">Transition</dt><dd>Eén stap in de afspraak. De schrijver bevestigt bijvoorbeeld dat de tip is ontvangen.</dd></div>
+        <div><dt lang="en">History</dt><dd>Alle stappen voor die afspraak, in de volgorde waarin ze zijn vastgelegd.</dd></div>
+        <div><dt lang="en">Evidence</dt><dd>Het bewijs voor een verklaring, zoals een bankbericht. Het origineel blijft buiten het register.</dd></div>
+        <div><dt lang="en">Register</dt><dd>De administratie die elke stap een volgnummer en een registratietijd geeft.</dd></div>
+        <div><dt lang="en">Decision</dt><dd>Het oordeel op basis van de regels en de stappen die op dat moment bekend waren.</dd></div>
       </dl>
+      <p>PAACT gebruikt geen blockchain. De World wijst een beheerder aan. Die voegt verklaringen toe en laat eerdere vermeldingen staan.</p>
+      <!-- BESLISSING WIARD: het checkpointpakket blijft lokaal tot Wiard over publicatie beslist. -->
     </section>
     <section>
       <h2>Wanneer is de betaling op tijd?</h2>
@@ -80,10 +101,11 @@
   </main>
   <footer>
     <div class="wrap">
-      <p class="notice" id="status"><span aria-hidden="true"></span>Paacty is in ontwikkeling. Je kunt nog niet via Paacty betalen of afspraken vastleggen.</p>
+      <p class="notice" id="status"><span aria-hidden="true"></span>In Paacty maak je spelafspraken. We willen elkaar hiermee geen juridische verplichtingen opleggen.</p>
       <div class="foot">
         <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
         <a href="lenen.html">Lenen</a>
+        <a href="samen.html">Samen</a>
         <a href="protocol.html">Het protocol</a>
         <a href="docs/PAACT-NL-1.0.pdf" download>Werkdocument 1.0 (pdf)</a>
         <!-- CONTACT_EMAIL: vervang de volgende span door een mailto-link zodra het adres bekend is. -->
