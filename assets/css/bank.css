@@ -1,66 +1,87 @@
 /* Op brede schermen blijft de kop gecentreerd, met de knop naast de eerste regel. */
 .home-intro {position:relative}
-.bank-launch {
+.demo-actions {display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin:1.25rem auto .5rem}
+.demo-launch {
   display:flex;align-items:center;justify-content:center;gap:.45em;
   position:relative;overflow:hidden;width:min(100%,17.5rem);min-height:3em;
-  margin:1.25rem auto .5rem;border:2px solid #c01422;border-radius:4em;
+  margin:0;border:2px solid #c01422;border-radius:4em;
   font:600 1.35rem/1.1 var(--display);text-decoration:none;color:white;
   background:linear-gradient(#ff5751,#e51622 42%,#c8081b 88%,#eb1c26);
   box-shadow:inset 0 2px 3px #ffffff80,0 5px #980e1a,0 10px 15px -4px #a413224f;
   text-shadow:0 1px 2px #8f0719;
 }
-.bank-launch svg {width:1.25em;height:1.25em}
-.bank-launch small {
+.demo-launch svg {width:1.25em;height:1.25em}
+.demo-launch small {
   font:1000 .49em/1 Nunito,sans-serif;letter-spacing:.04em;text-transform:uppercase;
   color:#b00819;background:white;padding:.42em .6em;border-radius:2em;text-shadow:none;
 }
-.bank-launch::before,.bank-launch::after {content:"";position:absolute;pointer-events:none}
-.bank-launch::before {
+.demo-launch::before,.demo-launch::after {content:"";position:absolute;pointer-events:none}
+.demo-launch::before {
   inset:4% 7% 66%;border-radius:50%;
   background:linear-gradient(#fffc,transparent 90%);transform:rotate(-1deg);
 }
-.bank-launch::after {
+.demo-launch::after {
   inset:-25% auto -25% -40%;width:30%;transform:skewX(-24deg);
   background:linear-gradient(90deg,transparent,#fff9,transparent);
 }
-.bank-launch:hover {color:white;filter:brightness(1.05)}
-.bank-launch:active {transform:translateY(3px);box-shadow:0 2px #980e1a}
+.demo-launch:hover {color:white;filter:brightness(1.05)}
+.demo-launch:active {transform:translateY(3px);box-shadow:0 2px #980e1a}
+.partner-launch {
+  background:linear-gradient(#23b99c,#00826d 42%,#006352 88%,#00856f);
+  border-color:#006756;text-shadow:0 1px 2px #004a3b;
+  box-shadow:inset 0 2px 3px #ffffff80,0 5px #004639,0 10px 15px -4px #0067564f;
+  gap:.35em;
+}
+.partner-launch span {font-size:.87em}
+.partner-launch small {color:var(--green)}
+.partner-launch:active {box-shadow:0 2px #004639}
 @media (prefers-reduced-motion:no-preference) {
-  .bank-launch::after {animation:shine 1.05s .45s ease-in-out}
-  .bank-launch:is(:hover,:focus-visible)::after {animation:shine .8s ease-in-out 2}
+  .demo-launch::after {animation:shine 1.05s .45s ease-in-out}
+  .demo-launch:is(:hover,:focus-visible)::after {animation:shine .8s ease-in-out 2}
   @keyframes shine {to {transform:translateX(510%) skewX(-24deg)}}
 }
 @media (min-width:56rem) {
   .home-intro h1 {font-size:min(6vw,4.9rem)}
-  .bank-launch {
-    position:absolute;right:0;top:2.4rem;margin:0;
+  .home-intro .rays {display:none}
+  .home-intro p span {display:block}
+  .demo-actions {margin:0}
+  .bank-launch {right:0}
+  .partner-launch {left:0}
+  .demo-launch {
+    position:absolute;top:2.4rem;
     width:24%;font-size:min(1.7vw,1.375rem);
   }
 }
 
-.bank-demo {text-align:center;padding:2rem 0 4rem}
-.bank-demo h1 span,.bank-demo #verdict {color:var(--green)}
-.bank-demo>p:not(.kicker) {max-width:31em;font-size:clamp(1.06rem,2vw,1.3rem);margin:1rem auto}
-.bank-demo>p.bank-info {font-size:1rem}
-.bank-demo .more {margin-inline:auto}
-.bank-card {
+.demo-page {text-align:center;padding:2rem 0 4rem}
+.demo-page h1 span,.demo-page #verdict {color:var(--green)}
+.demo-page>p:not(.kicker) {max-width:31em;font-size:clamp(1.06rem,2vw,1.3rem);margin:1rem auto}
+.demo-page>p.demo-info {font-size:1rem}
+.demo-page .more {margin-inline:auto}
+.demo-card {
   background:white;border-radius:1.75rem;padding:clamp(1rem,4vw,2.2rem);
   max-width:32rem;margin:1.75rem auto;box-shadow:0 9px 28px #81420919;
 }
-.bank-card h2 {font-size:clamp(1.55rem,4vw,2.1rem);margin-bottom:1.2rem}
-.bank-card h2:focus {outline:none}
-.bank-card button {font:900 1.05rem/1.35 Nunito,sans-serif;border:none}
-.bank-card .bank-choice {
+.demo-card h2 {font-size:clamp(1.55rem,4vw,2.1rem);margin-bottom:1.2rem}
+.demo-card h2:focus {outline:none}
+.demo-card button {font:900 1.05rem/1.35 Nunito,sans-serif;border:none}
+.demo-card .demo-choice {
   display:flex;width:100%;align-items:center;gap:.8rem;margin-top:.85rem;
   padding:.9rem 1rem;border-radius:1rem;background:#fff3d8;color:var(--ink);
   text-align:left;font-size:.95rem;font-weight:650;
 }
-.bank-choice svg {width:2.75rem;flex:none}
-.bank-choice strong {display:block;font:600 1.4rem/1.3 var(--display)}
-.bank-choice span:last-child {margin-left:auto;font-size:1.6rem}
-.bank-choice[data-bank="maan"] {background:#e8efff}
-.bank-choice:hover {box-shadow:inset 0 0 0 2px var(--ink)}
-.bank-card .bank-back {display:block;margin:1rem auto 0;padding:.6rem;background:none;color:var(--green);text-decoration:underline;text-underline-offset:.2em}
-.bank-card dl {margin:1.2rem 0 .65rem;padding:.7rem 0;border-block:2px dashed var(--rule)}
-.bank-card dl div {display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 .5rem;padding:.25rem 0}
-.bank-card dd {font-weight:900;font-variant-numeric:tabular-nums}
+.demo-choice svg {width:2.75rem;flex:none}
+.demo-choice strong {display:block;font:600 1.4rem/1.3 var(--display)}
+.demo-choice span:last-child {margin-left:auto;font-size:1.6rem}
+.demo-choice[data-bank="maan"] {background:#e8efff}
+.demo-choice:hover {box-shadow:inset 0 0 0 2px var(--ink)}
+.demo-card .demo-back {display:block;margin:1rem auto 0;padding:.6rem;background:none;color:var(--green);text-decoration:underline;text-underline-offset:.2em}
+.demo-card dl {margin:1.2rem 0 .65rem;padding:.7rem 0;border-block:2px dashed var(--rule)}
+.demo-card dl div {display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 .5rem;padding:.25rem 0}
+.demo-card dd {font-weight:900;font-variant-numeric:tabular-nums}
+
+.demo-choice[data-partner="uil"] {background:#ddf4e8}
+.demo-choice .avatar {font-size:2rem;line-height:1}
+.partner-demo .button {background:var(--green)}
+.partner-demo .button:hover {background:var(--ink)}
+.partner-demo .demo-card p+p {margin-top:.8rem}

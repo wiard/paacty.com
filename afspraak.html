@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://paacty.com/afspraak.html">
+  <title>Maak een afspraak · Paacty-demo</title>
+  <meta name="description" content="Kies een partner voor de buurttuin. Spreek samen af wie wat doet, wanneer en wie het bevestigt.">
+  <meta name="theme-color" content="#fff9ee">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <link rel="stylesheet" href="assets/css/bank.css?v=2">
+  <script defer src="assets/js/afspraak.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="Paacty">
+  <meta property="og:url" content="https://paacty.com/afspraak.html">
+  <meta property="og:title" content="Maak een afspraak · Paacty-demo">
+  <meta property="og:description" content="Kies een partner voor de buurttuin. Spreek samen af wie wat doet, wanneer en wie het bevestigt.">
+  <meta property="og:image" content="https://paacty.com/assets/img/buurttuin.webp">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:alt" content="Rode Vos, Gouden Bij en Groene Uil in de buurttuin.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Maak een afspraak · Paacty-demo">
+  <meta name="twitter:description" content="Kies een partner voor de buurttuin. Spreek samen af wie wat doet, wanneer en wie het bevestigt.">
+  <meta name="twitter:image" content="https://paacty.com/assets/img/buurttuin.webp">
+  <meta name="twitter:image:alt" content="Rode Vos, Gouden Bij en Groene Uil in de buurttuin.">
+</head>
+<body>
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+  <header class="mast wrap">
+    <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+    <a class="phase" href="#status">In ontwikkeling</a>
+    <nav aria-label="Hoofdnavigatie">
+      <a href="index.html">Home</a>
+      <a href="lenen.html">Lenen</a>
+      <a href="leenspel.html">Het leenspel</a>
+      <a href="samen.html">Samen</a>
+      <a href="geld.html">Geld</a>
+      <a class="nav-cta" href="protocol.html">Protocol</a>
+    </nav>
+  </header>
+  <main id="inhoud" class="demo-page partner-demo wrap">
+    <p class="kicker">Demo · De buurttuin</p>
+    <h1>Maak een <span>afspraak</span></h1>
+    <p>Jij bent Rode Vos. Zaterdag ga je vier uur spitten in de buurttuin. Wie helpt je mee?</p>
+    <div class="demo-card">
+      <noscript>Voor deze demo heb je JavaScript nodig. Lees ook <a href="samen.html#tuin">het verhaal van de buurttuin</a>.</noscript>
+      <section id="partners" hidden>
+        <h2 tabindex="-1">Kies je partner</h2>
+        <button type="button" class="demo-choice" data-partner="bij">
+          <span class="avatar" aria-hidden="true">🐝</span>
+          <span><strong>Gouden Bij</strong>Geeft de tuin 20 planten</span><span aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="demo-choice" data-partner="uil">
+          <span class="avatar" aria-hidden="true">🦉</span>
+          <span><strong>Groene Uil</strong>Leent je een spade</span><span aria-hidden="true">→</span>
+        </button>
+      </section>
+      <section id="proposal" hidden>
+        <h2 tabindex="-1"></h2>
+        <p id="promise"></p>
+        <p id="witness"></p>
+        <button type="button" class="button" id="accept">Ik ga akkoord</button>
+        <button type="button" class="demo-back">Kies een ander</button>
+      </section>
+      <section id="agreed" hidden>
+        <h2 tabindex="-1">Afgesproken!</h2>
+        <p id="confirmation"></p>
+        <button type="button" class="button" id="finish"></button>
+        <button type="button" class="demo-back">Opnieuw beginnen</button>
+      </section>
+      <section id="done" hidden>
+        <h2 tabindex="-1">Afspraak nagekomen</h2>
+        <p id="outcome"></p>
+        <button type="button" class="demo-back">Maak nog een afspraak</button>
+      </section>
+    </div>
+    <p class="demo-info">Je oefent met verzonnen partners. Niemand krijgt een uitnodiging en de afspraak wordt nergens opgeslagen.</p>
+    <a class="more" href="samen.html#tuin">Meer over de buurttuin <span aria-hidden="true">→</span></a>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p class="notice" id="status"><span aria-hidden="true"></span>In Paacty maak je spelafspraken. We willen elkaar hiermee geen juridische verplichtingen opleggen.</p>
+      <div class="foot">
+        <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+        <a href="lenen.html">Lenen</a>
+        <a href="samen.html">Samen</a>
+        <a href="geld.html">Geld</a>
+        <a href="protocol.html">Het protocol</a>
+        <a href="docs/PAACT-NL-1.0.pdf" download>Werkdocument 1.0 (pdf)</a>
+        <!-- CONTACT_EMAIL: vervang de volgende span door een mailto-link zodra het adres bekend is. -->
+        <span class="contact">Contact · e-mailadres volgt</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
