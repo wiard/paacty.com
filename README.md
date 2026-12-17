@@ -2,7 +2,7 @@
 
 **Je begint met niets. Behalve het vertrouwen van een ander.**
 
-[Home](index.html) · [Lenen](lenen.html) · [Het leenspel](leenspel.html) · [Samen](samen.html) · [Geld](geld.html) · [Protocol](protocol.html) · [PAACT 1.0 (pdf)](docs/PAACT-NL-1.0.pdf)
+[Home](index.html) · [Samen](samen.html) · [Lenen](lenen.html) · [Het leenspel](leenspel.html) · [Geld](geld.html) · [Protocol](protocol.html) · [PAACT 1.0 (pdf)](docs/PAACT-NL-1.0.pdf)
 
 Dit is de broncode van de Nederlandstalige, statische website [paacty.com](https://paacty.com). De site laat zien wat Paacty is en wat het protocol PAACT doet, aan de hand van fictieve voorbeelden. De site verwerkt geen betalingen. De demonstraties vragen geen persoonsgegevens en gebruiken geen trackers of cookies. De webhost ontvangt bij een bezoek wel de gebruikelijke verzoeken voor webbestanden.
 
@@ -157,7 +157,7 @@ Dubbelklik op [index.html](index.html). Alle pagina's, afbeeldingen, scripts en 
 
 - Open [Lenen](lenen.html). Kies 23:59 en 00:01. De uitkomst wisselt tussen op tijd en te laat. De twee proeven in de pdf toetsen de grens op de seconde.
 - Open [Test de bonnen](index.html#bonnen). Wissel tussen A en B met een klik, een tik, of met Tab en de pijltjestoetsen. Bon A toont 'Op tijd!' en bon B 'We weten het niet zeker'. Beide gaan over dezelfde betaling. Op 17 december is 10:59:58 in Amsterdam gelijk aan 09:59:58 UTC.
-- Vergroot de illustratie met het pictogram rechtsonder en sluit met Escape. De volledige PNG wordt pas op verzoek geladen. De kleine WebP is voor schermen tot en met 700 CSS-pixels.
+- Vergroot de buurttuin en de winkel met het pictogram rechtsonder en sluit met Escape. De volledige PNG wordt pas op verzoek geladen. De kleine WebP is voor schermen tot en met 700 CSS-pixels.
 - Open [Samen](samen.html) en volg de link naar de proef. Controleer of de download vier bladen met versie 01.2 bevat. Controleer op blad 1 de kolommen Wederdienst en Druk.
 - Klik op [Sluit een paact](paact.html) en doorloop de vier stappen. Pas als beide vakjes zijn aangevinkt, sluit het paact.
 - Kies in de [buurttuin](afspraak.html) Gouden Bij of Groene Uil. Probeer beide voorbeelden en kijk wie de ontvangst bevestigt. Er wordt niets verstuurd of opgeslagen.

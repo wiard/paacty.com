@@ -1,7 +1,7 @@
 'use strict';
 
 (() => {
-  const trigger = document.querySelector('.partner-launch');
+  let opener;
   const dialog = document.getElementById('paact-dialog');
   const root = dialog || document.getElementById('paact-example');
   const partners = {
@@ -149,18 +149,24 @@
 
   if (!dialog) return start();
   if (!dialog.showModal) return;
-  trigger.setAttribute('aria-haspopup', 'dialog');
-  trigger.addEventListener('click', event => {
+  for (const link of document.querySelectorAll('[data-paact]')) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', openDemo);
+  }
+
+  function openDemo(event) {
     if (event.ctrlKey || event.shiftKey || event.metaKey || event.altKey || event.button !== 0) return;
     event.preventDefault();
+    opener = event.currentTarget;
     start();
     dialog.showModal();
     focusStep();
-  });
+  }
+
   dialog.addEventListener('close', () => {
     dialog.replaceChildren();
     choice = null;
-    trigger.focus({preventScroll: true});
+    opener.focus({preventScroll: true});
   });
   dialog.addEventListener('keydown', event => {
     if (event.key !== 'Tab') return;

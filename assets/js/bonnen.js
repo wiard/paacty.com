@@ -11,20 +11,20 @@ demo.addEventListener('change', event => {
   if (id === 'a') celebrate(ticket);
 });
 
-const expand = document.querySelector('.expand');
-const viewer = document.querySelector('dialog:not(#paact-dialog)');
-if (expand && viewer?.showModal) {
-  expand.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    if (!viewer.querySelector('img')) {
-      const poster = new Image(1536, 1024);
-      poster.alt = document.querySelector('.scene img').alt;
-      poster.src = expand.href;
+const viewer = document.getElementById('illustratie');
+if (viewer?.showModal) {
+  const poster = new Image();
+  for (const link of document.querySelectorAll('.scene .expand')) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      poster.alt = link.closest('.scene').querySelector('img').alt;
+      poster.src = link.href;
       viewer.append(poster);
-    }
-    viewer.showModal();
-  });
+      viewer.showModal();
+    });
+  }
   viewer.addEventListener('click', event => {
     if (event.target === viewer || event.target.closest('button')) viewer.close();
   });

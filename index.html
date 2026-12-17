@@ -4,31 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://paacty.com/">
-  <title>Paacty — Op tijd betaald. Het bewijs kwam later.</title>
+  <title>Paacty — Je hebt meer te geven dan geld.</title>
   <meta name="description" content="Met Paacty maak je samen afspraken over hulp, tijd, spullen of geld. Jullie kiezen wie bevestigt dat het gelukt is.">
   <meta name="theme-color" content="#fff9ee">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="stylesheet" href="assets/css/site.css">
-  <link rel="stylesheet" href="assets/css/bank.css?v=3">
+  <link rel="stylesheet" href="assets/css/home.css">
   <link rel="stylesheet" href="assets/css/paact.css">
   <script defer src="assets/js/confetti.js"></script>
-  <script defer src="assets/js/bonnen.js?v=2"></script>
-  <script defer src="assets/js/paact.js"></script>
+  <script defer src="assets/js/bonnen.js?v=3"></script>
+  <script defer src="assets/js/paact.js?v=2"></script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="nl_NL">
   <meta property="og:site_name" content="Paacty">
   <meta property="og:url" content="https://paacty.com/">
-  <meta property="og:title" content="Paacty — Op tijd betaald. Het bewijs kwam later.">
+  <meta property="og:title" content="Paacty — Je hebt meer te geven dan geld.">
   <meta property="og:description" content="Met Paacty maak je samen afspraken over hulp, tijd, spullen of geld. Jullie kiezen wie bevestigt dat het gelukt is.">
-  <meta property="og:image" content="https://paacty.com/assets/img/paacty-hero.png">
-  <meta property="og:image:width" content="1536">
-  <meta property="og:image:height" content="1024">
-  <meta property="og:image:alt" content="Noor betaalt bij Studio Noord. De bank bevestigt de betaling negen seconden later.">
+  <meta property="og:image" content="https://paacty.com/assets/img/buurttuin.webp">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:alt" content="In de moestuin werkt Rode Vos met een schepje, brengt Gouden Bij een plantje en geeft Groene Uil de planten water met een gieter.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Paacty — Op tijd betaald. Het bewijs kwam later.">
+  <meta name="twitter:title" content="Paacty — Je hebt meer te geven dan geld.">
   <meta name="twitter:description" content="Met Paacty maak je samen afspraken over hulp, tijd, spullen of geld. Jullie kiezen wie bevestigt dat het gelukt is.">
-  <meta name="twitter:image" content="https://paacty.com/assets/img/paacty-hero.png">
-  <meta name="twitter:image:alt" content="Noor, de winkelier en het bericht van de bank.">
+  <meta name="twitter:image" content="https://paacty.com/assets/img/buurttuin.webp">
+  <meta name="twitter:image:alt" content="In de moestuin werkt Rode Vos met een schepje, brengt Gouden Bij een plantje en geeft Groene Uil de planten water met een gieter.">
 </head>
 <body>
   <a class="skip" href="#inhoud">Naar de inhoud</a>
@@ -46,10 +46,10 @@
   </header>
   <main id="inhoud">
     <section class="intro wrap home-intro" aria-labelledby="kop">
-      <h1 id="kop"><svg class="rays" aria-hidden="true" viewBox="0 0 64 68"><path d="M56 23 48 4M34 36 8 21M28 56 5 61"/></svg>Op tijd betaald.<br><span>Het bewijs kwam <span class="marked">later.<svg aria-hidden="true" viewBox="0 0 220 23" preserveAspectRatio="none"><path fill="currentColor" d="M3 17Q99 -7 210 9Q224 14 213 19Q112 10 8 23Q0 24 3 17Z"/></svg></span></span></h1>
+      <h1 id="kop"><svg class="rays" aria-hidden="true" viewBox="0 0 64 68"><path d="M56 23 48 4M34 36 8 21M28 56 5 61"/></svg>Je hebt <span>meer <span class="giving">te <span class="marked">geven<svg aria-hidden="true" viewBox="0 0 220 23" preserveAspectRatio="none"><path fill="currentColor" d="M3 17Q99 -7 210 9Q224 14 213 19Q112 10 8 23Q0 24 3 17Z"/></svg></span></span></span> dan geld.</h1>
       <p>Met Paacty maak je samen afspraken over hulp, tijd, spullen of geld. <span>Jullie kiezen wie bevestigt dat het gelukt is.</span></p>
       <div class="demo-actions">
-        <a class="demo-launch partner-launch" href="paact.html">
+        <a class="demo-launch partner-launch" data-paact href="paact.html">
           <span aria-hidden="true">🤝</span> Sluit een paact <small>Demo</small>
         </a>
         <a class="demo-launch bank-launch" href="bank.html">
@@ -59,13 +59,65 @@
           Koppel je bank <small>Demo</small>
         </a>
       </div>
+      <div class="scene garden-scene">
+        <img width="1672" height="941" fetchpriority="high" src="assets/img/buurttuin.webp" alt="In de moestuin werkt Rode Vos met een schepje, brengt Gouden Bij een plantje en geeft Groene Uil de planten water met een gieter.">
+        <a class="expand" href="assets/img/buurttuin.webp" aria-label="Vergroot de buurttuin" title="Buurttuin vergroten">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>
+        </a>
+      </div>
     </section>
+    <section class="steps wrap" aria-labelledby="stappen">
+      <h2 id="stappen">Zo werkt een paact</h2>
+      <ol>
+        <li><span class="prop fox" aria-hidden="true"></span>
+          <h3>Met wie?</h3>
+          <p>Een persoon, een groep of een initiatief.</p></li>
+        <li><span class="prop bee" aria-hidden="true"></span>
+          <h3>Wat spreken we af?</h3>
+          <p>Hulp, tijd, iets lenen, iets geven of geld.</p></li>
+        <li><span class="prop glass" aria-hidden="true"></span>
+          <h3>Hoe?</h3>
+          <p>Iets terug (Trust) of zonder tegenprestatie (Gift). Een deadline, als je wilt.</p></li>
+        <li><span class="prop check" aria-hidden="true"></span>
+          <h3>Samen tekenen.</h3>
+          <p>Pas als jullie allebei ja zeggen, staat het paact.</p></li>
+      </ol>
+      <a class="more" href="paact.html" data-paact>Probeer het: sluit een paact <span aria-hidden="true">→</span></a>
+    </section>
+    <div class="examples wrap">
+      <aside class="friends together">
+        <img loading="lazy" src="assets/img/buurttuin.webp" width="176" height="136" alt="">
+        <div>
+          <h2>Samen iets doen.</h2>
+          <p>Vier uur tuinieren, gereedschap lenen, twintig plantjes. Niemand hoeft te bepalen wat een uur waard is.</p>
+          <a class="more" href="samen.html">Ontdek Samen en probeer de papieren proef <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+      <aside class="friends">
+        <span class="prop noor" aria-hidden="true"></span>
+        <div>
+          <h2>Ook voor voorschieten tussen vrienden</h2>
+          <p>Noor schiet Daan € 40 voor. Is hij op tijd als hij vlak voor middernacht terugbetaalt?</p>
+          <a class="more" href="lenen.html">Probeer het met Daan <span aria-hidden="true">→</span></a>
+          <a class="more" href="leenspel.html">Speel het leenspel <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+      <aside class="friends money-link">
+        <span class="prop bank" aria-hidden="true"></span>
+        <div>
+          <h2>Geld bij een afspraak</h2>
+          <p>Spreek een bedrag en een deadline af. Betaal via je eigen bank. Paacty houdt bij of het op tijd was.</p>
+          <a class="more" href="geld.html">Bekijk het voorbeeld <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+    </div>
     <section id="verhaal" class="story wrap" aria-label="Het verhaal van Noor">
+      <h2><svg class="rays" aria-hidden="true" viewBox="0 0 64 68"><path d="M56 23 48 4M34 36 8 21M28 56 5 61"/></svg>Op tijd betaald.<br><span>Het bewijs kwam <span class="marked">later.<svg aria-hidden="true" viewBox="0 0 220 23" preserveAspectRatio="none"><path fill="currentColor" d="M3 17Q99 -7 210 9Q224 14 213 19Q112 10 8 23Q0 24 3 17Z"/></svg></span></span></h2>
       <div class="scene">
         <picture>
           <source type="image/webp" media="(max-width: 700px)" srcset="assets/img/paacty-hero-800.webp">
           <source type="image/webp" srcset="assets/img/paacty-hero.webp">
-          <img width="1536" height="1024" fetchpriority="high" src="assets/img/paacty-hero.png" alt="Noor koopt een mok bij Studio Noord. De bank schrijft om 09:59:58 het geld bij. Om 10:00:00 wacht de winkelier nog. Om 10:00:07 brengt de blauwe bankmascotte het bewijs.">
+          <img width="1536" height="1024" loading="lazy" src="assets/img/paacty-hero.png" alt="Noor koopt een mok bij Studio Noord. De bank schrijft om 09:59:58 het geld bij. Om 10:00:00 wacht de winkelier nog. Om 10:00:07 brengt de blauwe bankmascotte het bewijs.">
         </picture>
         <a class="expand" href="assets/img/paacty-hero.png" aria-label="Bekijk de hele illustratie met tijdlijn" title="Hele illustratie bekijken">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>
@@ -124,36 +176,22 @@
     </section>
     <section class="why wrap" id="waarom">
       <h2>Waarom Paacty?</h2>
-      <div><p>Een te late betaling kan geld kosten. Een onterechte aanmaning kan ruzie opleveren. En Noor wilde gewoon een mok.</p>
-      <p>Wie een aanmaning stuurt, wil kunnen uitleggen waarom. Paacty brengt de afspraak, het bankbewijs en het moment van ontvangst bij elkaar.</p>
-      <a class="more" href="protocol.html">Zo werkt het PAACT-protocol <span aria-hidden="true">→</span></a></div>
+      <div>
+        <p>Mensen doen voortdurend dingen voor elkaar: helpen, lenen, voorschieten, samen iets opbouwen. Vaak gaat dat goed. Soms ontstaat er onduidelijkheid. Wie zei wat? Was het op tijd? Hoefde het nog terug?</p>
+        <p>Paacty maakt zulke afspraken helder en controleerbaar, zonder dat alles een prijs hoeft te krijgen. Je kiest samen wat je afspreekt, wie bevestigt dat het gelukt is, en of er iets tegenover staat.</p>
+        <a class="more" href="protocol.html">Zo werkt het PAACT-protocol <span aria-hidden="true">→</span></a>
+      </div>
     </section>
-    <aside class="friends wrap">
-      <span class="prop noor" aria-hidden="true"></span>
-      <div>
-        <h2>Ook voor voorschieten tussen vrienden</h2>
-        <p>Noor schiet Daan € 40 voor. Is hij op tijd als hij vlak voor middernacht terugbetaalt?</p>
-        <a class="more" href="lenen.html">Probeer het met Daan <span aria-hidden="true">→</span></a>
-        <a class="more" href="leenspel.html">Speel het leenspel <span aria-hidden="true">→</span></a>
+    <div class="philosophy">
+      <div class="wrap">
+        <p>Mensen hebben elkaar nodig om dingen te realiseren.<br>
+          Geld is een van de middelen.<br>
+          Afspraken geven samenwerking vorm.<br>
+          Vertrouwen geeft haar ruimte.</p>
+        <small>Paacty is in ontwikkeling. Alles op deze site is een voorbeeld.</small>
       </div>
-    </aside>
-    <aside class="friends together wrap">
-      <img loading="lazy" src="assets/img/buurttuin.webp" width="176" height="136" alt="">
-      <div>
-        <h2>Je hebt meer te geven dan geld.</h2>
-        <p>Mensen hebben elkaar nodig om dingen te realiseren. Geld is een van de middelen. Afspraken geven samenwerking vorm. Vertrouwen geeft haar ruimte.</p>
-        <a class="more" href="samen.html">Ontdek Samen en probeer de papieren proef <span aria-hidden="true">→</span></a>
-      </div>
-    </aside>
-    <aside class="friends money-link wrap">
-      <span class="prop bank" aria-hidden="true"></span>
-      <div>
-        <h2>Geld bij een afspraak</h2>
-        <p>Spreek een bedrag en een deadline af. Betaal via je eigen bank. Paacty houdt bij of het op tijd was.</p>
-        <a class="more" href="geld.html">Bekijk het voorbeeld <span aria-hidden="true">→</span></a>
-      </div>
-    </aside>
-    <dialog aria-label="De aankoop van Noor">
+    </div>
+    <dialog id="illustratie" aria-label="Vergrote illustratie">
       <button type="button" aria-label="Sluiten" autofocus>×</button>
     </dialog>
     <dialog id="paact-dialog" class="paact" aria-label="Sluit een paact · Demo"></dialog>
