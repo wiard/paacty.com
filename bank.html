@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://paacty.com/bank.html">
+  <title>Bank koppelen · Paacty-demo</title>
+  <meta name="description" content="Kies een fictieve bank en ontdek wat het bankbericht vertelt over de betaling van Noor.">
+  <meta name="theme-color" content="#fff9ee">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <link rel="stylesheet" href="assets/css/bank.css">
+  <script defer src="assets/js/bank.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="Paacty">
+  <meta property="og:url" content="https://paacty.com/bank.html">
+  <meta property="og:title" content="Bank koppelen · Paacty-demo">
+  <meta property="og:description" content="Kies een fictieve bank en ontdek wat het bankbericht vertelt over de betaling van Noor.">
+  <meta property="og:image" content="https://paacty.com/assets/img/paacty-hero.png">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="Noor betaalt bij Studio Noord. De bank bevestigt de betaling negen seconden later.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bank koppelen · Paacty-demo">
+  <meta name="twitter:description" content="Kies een fictieve bank en ontdek wat het bankbericht vertelt over de betaling van Noor.">
+  <meta name="twitter:image" content="https://paacty.com/assets/img/paacty-hero.png">
+  <meta name="twitter:image:alt" content="Noor, de winkelier en het bericht van de bank.">
+</head>
+<body>
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+  <header class="mast wrap">
+    <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+    <a class="phase" href="#status">In ontwikkeling</a>
+    <nav aria-label="Hoofdnavigatie">
+      <a href="index.html">Home</a>
+      <a href="lenen.html">Lenen</a>
+      <a href="leenspel.html">Het leenspel</a>
+      <a href="samen.html">Samen</a>
+      <a href="geld.html">Geld</a>
+      <a class="nav-cta" href="protocol.html">Protocol</a>
+    </nav>
+  </header>
+  <main id="inhoud" class="bank-demo wrap">
+    <p class="kicker">Demo · Fictieve banken</p>
+    <h1>Koppel je <span>bank</span></h1>
+    <p>Je speelt de winkelier van Studio Noord. Was de € 24,50 van Noor op tijd binnen?</p>
+    <div class="bank-card">
+      <noscript>Voor deze demo heb je JavaScript nodig. Je kunt ook <a href="index.html#bonnen">de twee bonnen bekijken</a>.</noscript>
+      <section id="choose" hidden>
+        <h2 tabindex="-1">Kies een oefenbank</h2>
+        <button type="button" class="bank-choice" data-bank="zon">
+          <svg aria-hidden="true" viewBox="0 0 48 48" fill="#ffb32f">
+            <circle cx="24" cy="24" r="11"/>
+            <path d="M24 4v4m0 32v4M4 24h4m32 0h4M10 10l3 3m22 22 3 3M10 38l3-3m22-22 3-3" stroke="#eb861b" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span><strong>Zonbank</strong>Datum en tijd</span><span aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="bank-choice" data-bank="maan">
+          <svg aria-hidden="true" viewBox="0 0 48 48">
+            <path fill="#4862b4" d="M29 4a20 20 0 1 0 15 26A17 17 0 0 1 29 4Z"/>
+            <path fill="#799ced" d="m36 7 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+          </svg>
+          <span><strong>Maanbank</strong>Alleen de datum</span><span aria-hidden="true">→</span>
+        </button>
+      </section>
+      <section id="consent" hidden>
+        <h2 tabindex="-1">Koppelen met <span id="chosen"></span>?</h2>
+        <p>Mag Paacty in dit voorbeeld één bankbericht bekijken om de betaling van Noor te controleren?</p>
+        <button type="button" class="button" id="allow">Ja, koppel in de demo</button>
+        <button type="button" class="bank-back">Annuleren</button>
+      </section>
+      <section id="result" hidden>
+        <h2 tabindex="-1" id="verdict"></h2>
+        <p id="reason"></p>
+        <dl>
+          <div><dt>Van Noor</dt><dd>€ 24,50</dd></div>
+          <div><dt id="source"></dt><dd id="booked"></dd></div>
+          <div><dt>Uiterlijk binnen</dt><dd>11:00:00</dd></div>
+          <div><dt>Bericht ontvangen</dt><dd>11:00:07</dd></div>
+        </dl>
+        <small>17 december 2026 · Amsterdam</small>
+        <button type="button" class="bank-back">Ontkoppel en kies opnieuw</button>
+      </section>
+    </div>
+    <p class="bank-info">Alles gebeurt met verzonnen gegevens. Je koppelt geen echte rekening en er gaat geen geld over.</p>
+    <a class="more" href="geld.html">Geld bij een afspraak <span aria-hidden="true">→</span></a>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p class="notice" id="status"><span aria-hidden="true"></span>In Paacty maak je spelafspraken. We willen elkaar hiermee geen juridische verplichtingen opleggen.</p>
+      <div class="foot">
+        <a class="brand" href="index.html" aria-label="Paacty, naar de homepagina">Paacty<span>.</span></a>
+        <a href="lenen.html">Lenen</a>
+        <a href="samen.html">Samen</a>
+        <a href="geld.html">Geld</a>
+        <a href="protocol.html">Het protocol</a>
+        <a href="docs/PAACT-NL-1.0.pdf" download>Werkdocument 1.0 (pdf)</a>
+        <!-- CONTACT_EMAIL: vervang de volgende span door een mailto-link zodra het adres bekend is. -->
+        <span class="contact">Contact · e-mailadres volgt</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
